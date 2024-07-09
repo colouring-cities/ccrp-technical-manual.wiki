@@ -1,4 +1,4 @@
-Polly to edit
+EDITOR/S: Polly Hudson
 
 
 The Colouring Cities Research Programmes' code base has been managed by The Alan Turing Institute, the UK's National Institute for Data Science and AI, since 2020. The CCRP's GitHub site was originally set up as part of the development of the 'Colouring London' prototype at the Centre for Advanced Spatial Analysis at University College London (CASA between 2014 and 2019. The concept of free online building atribute mapping platforms that bring together comprehensive spatial data on the characteristics, performance and historical evolution of the stock, to support urban sustainability, and do this through multisector knowledge sharing, was first tested at The Building Exploratory charitable trust, London in 1998.
