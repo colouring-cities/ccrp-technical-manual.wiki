@@ -1,3 +1,4 @@
+EDITORS: Group
 
 
 ## Cloud services suggested for running a Colouring Cities application.
