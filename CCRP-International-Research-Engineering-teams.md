@@ -22,7 +22,7 @@ ________________________________________________________________________________
 
 ____________________________________________________________________________________________________________________________________________
 
-### Colouring Canada/Concordia (CCRP Technical Group Chair):
+### Colouring Canada/Concordia (CCRP Technical Group Chair)
 
 **Current team:** 
 * Oriol Gavalda (Concordia University) please add start date
