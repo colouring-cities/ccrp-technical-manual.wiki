@@ -1,4 +1,4 @@
-PAGE EDITORS: Colouring Platform PIs
+EDITORS: Initially group, then PIs 
 
 _(Please feel free to add links to engineer profiles for academic institution sites only,thanks, see 'Polly Hudson' below as an example)_.
 
