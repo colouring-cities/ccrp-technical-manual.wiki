@@ -1,6 +1,6 @@
 PAGE EDITORS: Colouring Platform PIs
 
-_(Please feel free to add links to engineer profiles but please academic institution sites only,(not linkedin etc), see 'Polly Hudson' below as an example)_.
+_(Please feel free to add links to engineer profiles for academic institution sites only,thanks, see 'Polly Hudson' below as an example)_.
 
 Below is information on CCRP current research software engineering, and alumnae. We are grateful to everyone for their contributions to the project.
 
