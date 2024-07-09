@@ -42,6 +42,7 @@ For a “Programmer”, “Software Developer” or “Research Software Enginee
 
 __________________________________________________________________________________________________________________________________________
 
+
 ### **Recommendations in relation to appointment of CCRP partner software engineering teams** 
 
 * Prioritisation of appointment and retention of research software engineers to maximise continuity, retain knowledge and advance institutional research goals, minimise costs of admin time appointing new engineers and getting them up to speed, and help support technical skills development of researchers and students. This approach also allows as much project funding as possible to be fed directly into academic research;
@@ -62,17 +63,19 @@ ________________________________________________________________________________
 
 __________________________________________________________________________________________________________________________________________
 
-## Key findings re sustaining high quality teams 
+## Notes on findings at UCL/Turing regarding regarding maximising sustainability of CCRP software engineering teams (2018-2022) 
 
-In addition to excellence in research software engineering, excellent working relationships between software engineers and non-technical researchers involved in content design are also critical. Platform development and management will involve painstaking incremental adjustment of interface details and subcategories, testing of diverse data capture methods, exploration of new data categories and types, tailoring of categories and interface to maximise accessibility for diverse audiences, as well as foreseeing and addressing data security and ethical concerns. Patience, helpfulness and a real interest in open data and in mutually supportive, cross disciplinary working are therefore key characteristics required by all members of CCRP teams.Key findings from Colouring London prototype development between 2016 and 2022 were as follows:
-
-* High quality research software engineering (RSE) input is integral to the success of all CCRP platforms;
+* High quality research software engineering (RSE) input is fundamental to the success of all CCRP platforms and as such collaborations on Colouring Cities platform set-up, between and across institutions should ideally involve close collaboration with university computer science departments and other related public research bodies;
 * RSE expertise and building stock expertise should be viewed as of equal importance in platform design;
-* RSE interest in open data, multidisciplinary collaboration, and communication, are vital. Not all engineers will interested in working with specialists from the humanities and the arts or in open knowledge systems. Interest in both as well as curiosity, patience, and flexibility are considered critical for platform success; 
-* Reliable, high quality SE teams are hard to put together and very difficult to sustain if they are run outside academic departments. Good freelance engineers often want to experiment with a range of projects. Money is often not a major incentive for engineers interested in open data therefore additional funding is unlikely to solve the problem of SE skills/knowledge gaps/loss; 
-* Ongoing change of SEs on CCRP teams is likely to occur causing interruption of work flows and time and knowledge loss. In-house academic software engineering teams are considered a more reliable source of high quality research software engineers but changing priorities of RSE teams over time should also be anticipated in planning;
+* RSE interest in open data, multidisciplinary collaboration, and communication, are vital. Not all engineers will be interested in working with specialists from the humanities and the arts or in open knowledge systems. Interest in both as well as curiosity, patience, and flexibility are considered critical for platform success; 
+* Reliable, high quality RSE teams are hard to put together and very difficult to sustain if they are run outside academic departments. Engineers will often want to experiment with a range of projects. Money is often not a major incentive for engineers interested in open data therefore additional funding is unlikely to solve the problem of SE skills/knowledge gaps/loss; 
+* Ongoing change of RSEs on CCRP teams should be expected. This has the potential to interrupt work flows lose time and knowledge. In-house academic software engineering teams are a much more reliable source of high quality research software engineers but changing priorities of RSE teams over time should also be anticipated in planning;
 * High quality software engineering is expensive. The scale of funds required to be raised to pay for even small amounts of engineering time means that large amounts of highly experimental work on platforms are often quite hard to carry out. Co-working on core repoistory code is designed to reduce costs of engineering time for all partners;
 * Colouring platform hosts should be aware in advance of the importance of planning for continuity of engineering and in also developing research softare engineering teams networks at national level, across universities to support this process. CCRP PIs are reliant on excellence and helpfulness of SE teams. Without CCRP SE engineering team collaboration across and within countries, SE team management and continuity, appointment of high quality engineers in a highly competitive environment, is likely to be an extremely time consuming and difficult aspect of project direction for PIs.
 
+In addition to excellence in research software engineering, excellent working relationships between software engineers and non-technical researchers involved in content design are also critical. Platform development and management will involve painstaking incremental adjustment of interface details and subcategories, testing of diverse data capture methods, exploration of new data categories and types, tailoring of categories and interface to maximise accessibility for diverse audiences, as well as foreseeing and addressing data security and ethical concerns. Patience, helpfulness and a real interest in open data and in mutually supportive, cross disciplinary working are therefore key characteristics required by all members of CCRP teams.
+
+
+__________________________________________________________________________________________________________________________________________
 
 
