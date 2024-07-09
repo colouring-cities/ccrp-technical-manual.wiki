@@ -12,3 +12,7 @@ _First iteration produced by Mateusz Konieczny Feb 2023_
 ### **Diagram showing CCRP content structuring**
 
 <img width="882" alt="Screenshot 2023-02-20 at 18 18 17" src="https://user-images.githubusercontent.com/42236514/220177005-29a51c34-b589-4910-a8f5-00e32e10c10d.png">
+
+
+![tom2](https://user-images.githubusercontent.com/42236514/161728942-4e8640af-2ca1-4b7d-aab7-4a4b4278fe75.JPG).
+_Image produced by Tom Russell 2017_
