@@ -1,4 +1,4 @@
-Mikle and Mateusz Please could you edit or move to the history page where applicable 
+Mikle and Mateusz Please could you edit or move to the 'history' page and to the 'how it works' page where applicable- thankls
 then will be group editing
 
 
