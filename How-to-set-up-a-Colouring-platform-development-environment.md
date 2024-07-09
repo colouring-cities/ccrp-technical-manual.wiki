@@ -59,3 +59,44 @@ Possible Problems We do not expect these changes to cause any technical problems
 Please ensure that any links and references in your code, documentation and applications are updated to reflect this new structure. Also, please double-check that you are using the correct repository before checking in any code.
 
 Feedback If you experience any issues with the new organisation structure, feel free to give us feedback using the discussion features on GitHub or create an issue.
+
+### Colouring Cities core updates
+
+As part of the transition from the Colouring London prototype to the expanding Colouring Cities Research Programme (CCRP), we have decided to implement some changes to make it easier for other projects to create and customise their own Colouring Cities platform.
+The first stage of this process has been the addition of a new config file, used to specify certain elements of the Colouring Cities 
+interface. These changes have now been deployed on the new 'colouring-core' and 'colouring-london' repositories.
+
+### Using CC-Config
+To customise the site, you will need to edit the file “app/src/cc-config.json” and modify the text strings (red in the example below) and the values (shown in green below) to customise the Colouring Cities interface. 
+
+<img width="489" alt="Screenshot 2023-02-15 at 13 26 04" src="https://user-images.githubusercontent.com/42236514/219040382-8baee5bf-0604-4bb8-9afe-55f074e77465.png">
+
+For example, changing the "cityName" from "London" to "[Your City Name]" will replace the logo and other properties across the entire site to use your city name instead of London. 
+You are also encouraged to update your githubURL to refer to your specific version of the project on GitHub. Also, please update the privacyStatement to inform users how their data will be stored (and what safeguards are in place). 
+
+
+
+ 
+Using/Modifying CC-Config in your Colouring Cities Code
+For Developers, Software Engineers and advanced users, here is a more detailed overview of how the CC-Config features work.
+The CCConfig code is defined in app/src/cc-config.ts and contains all of the variables that can be used in your code.
+
+
+<img width="425" alt="Screenshot 2023-02-15 at 13 26 12" src="https://user-images.githubusercontent.com/42236514/219040379-3eb91892-7d7b-4d85-86b0-7d3b6fe89bfd.png">
+
+  
+The value of these variables are defined in JSON format in app/src/cc-config.json
+
+<img width="469" alt="Screenshot 2023-02-15 at 13 26 23" src="https://user-images.githubusercontent.com/42236514/219040372-de33f05f-5797-487a-b474-bbe26ac721ae.png">
+ 
+And to use the cc-config parameters in your code, you will need to import the files using the following lines of code
+import { CCConfig } from '../../cc-config';
+let config: CCConfig = require('../../cc-config.json')
+
+
+<img width="483" alt="Screenshot 2023-02-15 at 13 26 30" src="https://user-images.githubusercontent.com/42236514/219040367-c55b24be-d761-4313-8652-4c1827a5466a.png">
+ 
+
+[Colouring Cities Configuration.docx](https://github.com/colouring-cities/manual/files/10743293/Colouring.Cities.Configuration.docx)
+
+[Colouring Cities Core Platform.docx](https://github.com/colouring-cities/manual/files/10743294/Colouring.Cities.Core.Platform.docx)
