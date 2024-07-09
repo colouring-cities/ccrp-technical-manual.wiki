@@ -7,8 +7,7 @@ Colouring London's technical architecture, GitHub repositories and open licences
 
 
 ![tom2](https://user-images.githubusercontent.com/42236514/161728942-4e8640af-2ca1-4b7d-aab7-4a4b4278fe75.JPG).
-_Image produced by Tom Russell 2017_.
-Image produced by Tom Russell 2017.
+_Image produced by Tom Russell 2017_
 
 In 2020 Colouring London's development moved to The Alan Turing Institute where the international Colouring Cities Research Programme was set up. This first forking of code was carried out in 2019 by the American University of Beirut, followed by collaborations with Bahrain, and Australia. Between 2021 and 2022, technical work on Colouring London CCRP core code was overseen by Turing's research engineering group and the code base for a new core colouring repository platform and for Colouring Britain roll out. During 2022 Tom Russell, now based at the University of Oxford funded international RSE meetings as part of his Software Sustainability Institute fellowship. Work also began on Colouring Indonesia. Between 2022 and 2023 the core repository was also supplemented with over 50,000 lines of code,for the 'Planning' section to support streaming and visualisation of planning data by application status at building level (part of a collaboration between the Turing and Loughborough University). Colouring Colombia and Colouring Germany also came on board in 2022, with Colouring Australia officially launched in the same year.
 
