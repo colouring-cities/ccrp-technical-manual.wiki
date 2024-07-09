@@ -6,7 +6,6 @@ Below are additional diagrams produce by Ed Chalstrey in 2022 showing the develo
 
 
 
-ed long term development flow Image produced by Ed Chalstrey 2022
 Overview of Colouring Cities platform set-up
 Key steps
 
