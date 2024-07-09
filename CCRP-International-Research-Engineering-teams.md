@@ -1,65 +1,129 @@
-International CCRP Software engineering teams
+
 Below is information on CCRP current research software engineering, and alumnae. We are grateful to everyone for their contributions to the project.
 
-**Alan Turing Institute**
+_(Please add links to engineer profiles but using academic institution sites only, thanks)_.
 
-Current:
+_____________________________________________________________________________________________________________________________________________
 
-    Dr Mike Simpson (University of Newcastle), CCRP/Turing RSE 2022-;
-    Tom Russell (University of Oxford) (Technical advisor Original technical lead at UCL-2017-2019;
-    Mateusz Konieczny (Attached to Loughborough University), Colouring Britain technical lead 2020-;
-    Polly Hudson (Alan Turing Institute), CCRP lead - Research Programme lead
+**Alan Turing Institute (CCRP lead)**
 
-Alumnae: Ed Chalstrey/Alan Turing Institute Research Engineering Group 2021-22;  Maciej Ziarkowski/UCL, 2019-20), Dominic Humphrey/UCL, 2018, Melda Salhab/UCL, 2019), Dr Martin de Jode UCL, 2019).
+**Current:**
+* Dr Mike Simpson (University of Newcastle), CCRP/Turing RSE 2022-;
+* Mateusz Konieczny (Attached to Loughborough University), Colouring Britain technical lead 2020-;
+* Tom Russell (University of Oxford) (Technical advisor) see also below 
+* [Polly Hudson](https://www.turing.ac.uk/people/researchers/polly-hudson) (Alan Turing Institute), CCRP lead - Research Programme lead/Non-technical
+
+**Alumnae:** 
+* Ed Chalstrey (Alan Turing Institute Research Engineering Group) (2021-22)
+* Maciej Ziarkowski (University College London (2019-2020)
+* Dominic Humphrey (University College London (2018),(University College London (2019)
+* Dr Martin de Jode UCL, (University College London (2019)
+* Tom Russell (University College London (2017-2019) Original technical lead for Colouring London prototype)
+
+_____________________________________________________________________________________________________________________________________________
 
 Colouring Australia:
 
-    Dr Henry Peterson (University of New South Wales)
+    **Current:** 
+Dr Henry Peterson (University of New South Wales)
     Alireza Shamakhy (University of New South Wales)
 
-Colouring Bahrain:
+_____________________________________________________________________________________________________________________________________________
 
-    Mohamed Ahmed, Back-end developer - part-time. Freelance.
-    Husain Aldurazi, Front-end developer - part-time. Freelance
-    Ali Naser, Development operation - part-time. Freelance.
+### Colouring Bahrain:
 
-Colouring Canada
+**Current team:** 
+* New team to be appointed by August 2024
 
-    Alireza Adli (Concordia University)
-    Christopher Gibbs (Concordia University)
+**Alumnae:** 
+* Mohamed Ahmed (consultant)
+* Husain Aldurazi, (consultant)
+* Ali Naser (Consultant) - please add date
+
+_____________________________________________________________________________________________________________________________________________
+
+### Colouring Canada:
+
+**Current team:** 
+* Oriol Gavalda (Concordia University) please add start date
+* Alireza Adli (Concordia University)please add start date
+* Christopher Gibbs (Concordia University)please add start date
+
+**Alumnae:** 
+_____________________________________________________________________________________________________________________________________________
+
 
 Colouring Colombia: The District University of Bogotá:
 
-    Maria Camila Velez (Editor, Age)
-    Javier Alejandro Beltran (Editor, Location)
-    Jean Janer Villafañe Romero (Editor, Construction)
-    Bryan Felipe Urrego (Editor, type)
-    Ebliss Yissela Segovia Venales (Editor, Current use)
-    Jenny Gabriela Romero Sua (Editor, planification)
-    Angie Juliana Pirachicán (Editor, landscape)
-    Jeyson Santiago Gómez Gómez (Editor, team)
-    Laura Ximena Choconta Pardo (Editor, sustainability)
-    Wilson Daniel Buitrago Mendoza (Editor, Dynamics)
-    David Mateo Liévano González (Editor, Community)
-    Juan David Dallos Becerra (Editor, Size)
+**Current:**
+* Maria Camila Velez (Editor, Age)
+* Javier Alejandro Beltran (Editor, Location)
+* Jean Janer Villafañe Romero (Editor, Construction)
+* Bryan Felipe Urrego (Editor, type)
+* Ebliss Yissela Segovia Venales (Editor, Current use)
+* Jenny Gabriela Romero Sua (Editor, planification)
+* Angie Juliana Pirachicán (Editor, landscape)
+* Jeyson Santiago Gómez Gómez (Editor, team)
+* Laura Ximena Choconta Pardo (Editor, sustainability)
+* Wilson Daniel Buitrago Mendoza (Editor, Dynamics)
+* David Mateo Liévano González (Editor, Community)
+* Juan David Dallos Becerra (Editor, Size)
 
-Colouring Germany:
+**Current:**
 
-    Theodor Rieche(IOER, 2022-)
+_____________________________________________________________________________________________________________________________________________
 
-Colouring Greece:
+**Colouring Germany:**
 
-    Yiorgos Panagiotopoulos (National Technical University Athens, 2021-)
+**Current:**
+* Theodor Rieche(IOER) 2022-
 
-Colouring Indonesia: King's College London and the Institut Teknologi Bandung:
+**Alumnae:**
 
-    Dr Zara Shabrina, King's College London;
-    (Alumnae: Please add with date)
+_____________________________________________________________________________________________________________________________________________
 
-Colouring Sweden (Mälardalen University):
+**Colouring Greece:**
 
-    Jalil Karimi (Mälardalen University)
+**Current:** New team at University of Patras being appointed
 
-Colouring Lebanon (American University of Beirut):
+**Alumnae:**
+* Yiorgos Panagiotopoulos (National Technical University Athens) 2021-
 
-    Current: Mahdi Maatouk
+_____________________________________________________________________________________________________________________________________________
+
+Colouring Indonesia: 
+
+**Current:** 
+* New team currently being appointed
+
+**Alumnae:** Zara please add
+
+
+_____________________________________________________________________________________________________________________________________________
+
+**Colouring Sweden (Mälardalen University):**
+
+**Current:** 
+* Leo Hatvani
+
+Alumnae: Allan please add
+
+_____________________________________________________________________________________________________________________________________________
+
+Colouring Lebanon
+
+Current: Pending restart
+* Mahdi Maatouk  (American University of Beirut)
+
+Alumnae: 
+
+_____________________________________________________________________________________________________________________________________________
+
+
+Colouring Swizerland 
+
+Current: Currently Appointing team
+
+Alumnae: 
+
+_____________________________________________________________________________________________________________________________________________
