@@ -1,4 +1,4 @@
-Mike and Mateusz  please add
+GROUP Discussion
 
 ## Colouring Cities platform domain names
 
