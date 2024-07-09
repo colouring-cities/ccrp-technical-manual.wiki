@@ -5,7 +5,7 @@ EDITORS: CCRP International Software Engineering Group
 
 For a “Programmer”, “Software Developer” or “Research Software Engineer” who will be able to contribute to Colouring Cities software development, set up and customise a Colouring Cities site and engage with the research from a technical standpoint. 
 
-# **Essential** 
+### **Essential** 
 
 * University affiliation (to maximise research skills and multidisciplnary knowledge sharing, and aid continuity within software engineering teams).
 
@@ -22,7 +22,7 @@ For a “Programmer”, “Software Developer” or “Research Software Enginee
 * Positive approach to and interest in a range of types of problem solving. 
 
 
-# **Desirable** 
+### **Desirable** 
 
 * Experience developing backend web applications using PostgreSQL, Nginx, NodeJS. 
 
