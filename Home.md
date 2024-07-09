@@ -5,7 +5,7 @@ The Manual is managed by The Alan Turing Institute and Concordia University, and
 _Please edit section titles below and create links to pages with the technical manual_
 
 e. g
-[CCRP International Software Engineering Teams](
+[CCRP International Software Engineering Teams](https://github.com/colouring-cities/ccrp-technical-manual/wiki/CCRP-International-Research-Engineering-teams)
 
 * [Introduction and History)
 * [Documentation on setting up a development environment]
