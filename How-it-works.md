@@ -1,7 +1,7 @@
 EDITING: GROUP
 
 
-### **Diagram showing operation and data schema**
+### **Diagram showing operation and data schema** (mateusz where says OS scan we replace with 'building footprints' as we want all footprints behind the fire wall? 
 
 <img width="1166" alt="Screenshot 2023-02-15 at 11 20 12" src="https://user-images.githubusercontent.com/42236514/219035620-fe3c0955-ae74-486c-aa09-508a75d3d3bb.png">
 
