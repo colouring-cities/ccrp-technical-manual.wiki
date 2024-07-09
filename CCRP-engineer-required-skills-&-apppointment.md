@@ -3,11 +3,11 @@ EDITORS: CCRP International Software Engineering Group
 
 ## **Software engineering jobspec recommendations**
 
-For a “Programmer”, “Software Developer” or “Research Software Engineer” who will be able to contribute to Colouring Cities software development, set up and customise a Colouring Cities site and engage with the research from a technical standpoint. Academic/research software engineers based in collaborating CCRP partner institutions, or collaborating with them are strongly recommended (see also below) to maximise skills and knowledge sharing, and continuity within software engineering teams.
+For a “Programmer”, “Software Developer” or “Research Software Engineer” who will be able to contribute to Colouring Cities software development, set up and customise a Colouring Cities site and engage with the research from a technical standpoint. 
 
 **Essential** 
 
-* University affiliation
+* University affiliation (to maximise research skills and multidisciplnary knowledge sharing, and aid continuity within software engineering teams).
 
 * Programming knowledge of JavaScript and/or TypeScript. 
 
