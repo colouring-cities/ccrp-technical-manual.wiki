@@ -1,6 +1,6 @@
-Mike and Polly to edit
+Mike and Polly to edit for all repos
 
-'Maintainer' access: Turing
+'Maintainer' access: 
 
 'Admin'Access: 
 
