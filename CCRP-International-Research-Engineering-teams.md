@@ -1,7 +1,7 @@
 
 Below is information on CCRP current research software engineering, and alumnae. We are grateful to everyone for their contributions to the project.
 
-_(Please add links to engineer profiles but using academic institution sites only, thanks)_.
+_(Please feel free to add links to engineer profiles but please academic institution sites only,(not linkedin etc), see 'Polly Hudson' below as an example)_.
 
 _____________________________________________________________________________________________________________________________________________
 
@@ -24,9 +24,9 @@ ________________________________________________________________________________
 
 Colouring Australia:
 
-    **Current:** 
-Dr Henry Peterson (University of New South Wales)
-    Alireza Shamakhy (University of New South Wales)
+**Current:** 
+* Dr Henry Peterson (University of New South Wales)
+* Alireza Shamakhy (University of New South Wales)
 
 _____________________________________________________________________________________________________________________________________________
 
