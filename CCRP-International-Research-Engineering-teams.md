@@ -5,7 +5,7 @@ _(Please feel free to add links to engineer profiles but please academic institu
 
 _____________________________________________________________________________________________________________________________________________
 
-## **and Colouring Britain/Alan Turing Institute (CCRP lead) **
+## Colouring Britain/Alan Turing Institute (CCRP lead)
 
 **Current team:**
 * Dr Mike Simpson (University of Newcastle), CCRP/Turing RSE 2022-;
