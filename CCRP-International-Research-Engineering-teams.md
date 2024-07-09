@@ -1,4 +1,4 @@
-PIs to edit
+EDITOR/S: Colouring Platform PIs
 
 _(Please feel free to add links to engineer profiles but please academic institution sites only,(not linkedin etc), see 'Polly Hudson' below as an example)_.
 
