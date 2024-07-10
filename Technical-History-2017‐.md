@@ -31,9 +31,9 @@ Since 2023 integration of data generated using computational approaches has been
 
 * 2017-19 Development of technical architecture by Tom Russell and launch of Colouring London platform at The Royal Institution of Chartered Surveyors, London, in 2019, as part of UCL's Centenary celebrations 
 
-2019 First international reproduction of code for Beirut
+* 2019 First international reproduction of code for Beirut
 
-2020 Move to The Alan Turing Institute where the Colouring Cities Research Programme is set up
+* 2020 Move to The Alan Turing Institute where the Colouring Cities Research Programme is set up
 
 
 
