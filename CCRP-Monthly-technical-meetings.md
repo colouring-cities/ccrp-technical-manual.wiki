@@ -1,0 +1,2 @@
+CCRP monthly technical meetings are run by Concordia University and chaired by Dr Oriol Gavalda. 
+These occur on the First Friday of each month at 1pm (Uk time). All members of CCRP engineering teams are welcome to join.
