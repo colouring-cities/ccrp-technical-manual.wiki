@@ -3,7 +3,7 @@ The CCRP Technical Manual is designed for research software engineers setting up
 The Manual is managed by The Alan Turing Institute and Concordia University, and co-edited by the CCRP International Research Software Engineering Group, chaired by Concordia. 
 
 
-* [How does the Colouring Cities system work](https://github.com/colouring-cities/ccrp-technical-manual/wiki/How-does-the-system-work)
+* [How does the Colouring Cities system work?](https://github.com/colouring-cities/ccrp-technical-manual/wiki/How-does-the-system-work)
 * [Who's involved?](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Who's-involved%3F)
 * [CCRP RSE protocols](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Technical-protocols)
 * [RSE job spec & tips for creating sustainable teams](https://github.com/colouring-cities/ccrp-technical-manual/wiki/RSE-job-spec-&-tips-for-creating-sustainable-teams)
