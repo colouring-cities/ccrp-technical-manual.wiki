@@ -8,7 +8,7 @@ The Manual is managed by The Alan Turing Institute and Concordia University, and
 * [CCRP RSE protocols](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Technical-protocols)
 * [RSE job spec & tips for creating sustainable teams](https://github.com/colouring-cities/ccrp-technical-manual/wiki/RSE-job-spec-&-tips-for-creating-sustainable-teams)
 * [GitHub access levels](https://github.com/colouring-cities/ccrp-technical-manual/wiki/GitHub-access-levels)
-* [How to set up a Colouring platform development environment](https://github.com/colouring-cities/ccrp-technical-manual/wiki/ 
+* [How to set up a Colouring platform development environment](https://github.com/colouring-cities/ccrp-technical-manual/wiki/) 
 * [CCRP Domain name use](https://github.com/colouring-cities/ccrp-technical-manual/wiki/CCRP-Domain-name-use)
 * [Security & Backups](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Security-&-Backups)
 * [Server and storage requirements](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Server-and-storage-requirements)
