@@ -5,6 +5,7 @@ EDITING: GROUP
 
 
 <img width="1300" alt="Screenshot 2024-07-10 at 19 04 03" src="https://github.com/user-attachments/assets/030afe0f-5866-462b-8521-3fe47e3970a9">
+_Image Polly Hudson July 2024_
 
 ___________________________________________________________________________________________________________________________________________
 
@@ -14,7 +15,7 @@ ________________________________________________________________________________
 <img width="1166" alt="Screenshot 2023-02-15 at 11 20 12" src="https://user-images.githubusercontent.com/42236514/219035620-fe3c0955-ae74-486c-aa09-508a75d3d3bb.png">
 (mateusz can we rename Os - building footprints and IDs as all footprints will be behind a firewall
 
-_First iteration produced by Mateusz Konieczny Feb 2023_
+_Image Mateusz Konieczny Feb 2023_
 
 ***
 
@@ -24,4 +25,4 @@ _First iteration produced by Mateusz Konieczny Feb 2023_
 
 
 ![tom2](https://user-images.githubusercontent.com/42236514/161728942-4e8640af-2ca1-4b7d-aab7-4a4b4278fe75.JPG).
-_Image produced by Tom Russell 2017_
+_Image Tom Russell 2017_
