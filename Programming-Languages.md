@@ -1,1 +1,0 @@
-EDITORS: Mike and Mateusz
