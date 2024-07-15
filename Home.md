@@ -5,6 +5,7 @@
 * [RSE Group Monthly meetings](https://github.com/colouring-cities/ccrp-technical-manual/wiki/RSE-Group-Monthly-meetings)
 * [RSE job spec & tips for creating sustainable teams](https://github.com/colouring-cities/ccrp-technical-manual/wiki/RSE-job-spec-&-tips-for-creating-sustainable-teams)
 * [GitHub access levels](https://github.com/colouring-cities/ccrp-technical-manual/wiki/GitHub-access-levels)
+* [Building Footprint sources](https://github.com/colouring-cities/manual/wiki/G2.-BUILDING-FOOTPRINTS-SOURCES)
 * [How to set up a Colouring platform development environment](https://github.com/colouring-cities/ccrp-technical-manual/wiki/) 
 * [CCRP Domain name use](https://github.com/colouring-cities/ccrp-technical-manual/wiki/CCRP-Domain-name-use)
 * [Security & Backups](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Security-&-Backups)
