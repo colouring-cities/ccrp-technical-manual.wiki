@@ -8,7 +8,7 @@ ________________________________________________________________________________
 
 ## Colouring Britain prototype/Alan Turing Institute (CCRP lead)
 
-**Current team:**
+**Current team & GitHub username:**
 * Dr Mike Simpson (University of Newcastle), CCRP/Turing RSE 2022-;
 * Mateusz Konieczny (Attached to Loughborough University), Colouring Britain technical lead 2020-;
 * Tom Russell (University of Oxford) (Technical advisor) see also below 
