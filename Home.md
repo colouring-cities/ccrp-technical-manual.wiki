@@ -12,6 +12,7 @@
 * [Server and storage requirements](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Server-and-storage-requirements)
 * [Downloads & Global database search facility](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Downloads-&-Global-database-search-facility)
 * [Sign up & email verification](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Sign-up-&-email-verification)
+* [Data Model Discussions](https://github.com/colouring-cities/ccrp-technical-manual/wiki/data-model-discussions)
 * [Languages](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Languages)
 * [Translation Tools](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Translation-Tools)
 * [Open Licences](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Open-Licences)
