@@ -5,7 +5,7 @@ CCRP General protocols for academic partners, and codes of conduct, can be found
 
 ## Specific technical protocols
 
-Please comment on the potential adoption of Matrix protocols below: 
+Could CCRP technical group members please comment on the potential adoption of Matrix protocols below- many thanks: 
 
 Matrix is an open protocol for decentralised, secure communications.
 
