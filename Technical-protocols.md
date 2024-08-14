@@ -1,7 +1,9 @@
 Posted by PH 
 
 ## General protocols
-CCRP General protocols for academic partners, and codes of conduct, can be found [here](https://github.com/colouring-cities/manual/wiki/F2.-PROTOCOLS-&-CODES-OF-CONDUCT)
+
+* CCRP Ethical frameowrk and ethics policies can be found [here](https://github.com/colouring-cities/manual/wiki/F1.-ETHICAL-FRAMEWORK-and-ethics-policies)
+* CCRP General protocols for academic partners, and codes of conduct, can be found [here](https://github.com/colouring-cities/manual/wiki/F2.-PROTOCOLS-&-CODES-OF-CONDUCT)
 
 ## Specific technical protocols
 
