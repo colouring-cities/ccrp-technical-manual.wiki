@@ -1,4 +1,3 @@
-Posted by PH 
 
 ## General protocols
 These should be read and agreed to by all members of technical teams: 
