@@ -4,6 +4,10 @@ These should be read and agreed to by all members of technical teams:
 * CCRP Ethical frameowrk and ethics policies can be found [here](https://github.com/colouring-cities/manual/wiki/F1.-ETHICAL-FRAMEWORK-and-ethics-policies)
 * CCRP General protocols for academic partners, and codes of conduct, can be found [here](https://github.com/colouring-cities/manual/wiki/F2.-PROTOCOLS-&-CODES-OF-CONDUCT)
 
+
+***
+
+
 ## Specific technical protocols
 
 Could CCRP technical group members comment on the potential adoption of Matrix protocols below?- many thanks: 
@@ -38,14 +42,49 @@ _Making the specification rely on non-standard/unspecified behaviour of other sy
 For further information see [The Matrix.org Foundation](https://matrix.org/foundation/about/)
 
 
-## Specific dataset and new security and privacy check list for discussion using the ODI's data ethics canvas questions
+***
+
+
+
+## New security and privacy check list 
+
+This draws from and adds to the ODI's data ethics canvas
 
 <img width="1196" alt="Screenshot 2023-06-07 at 16 01 45" src="https://github.com/colouring-cities/manual/assets/42236514/2e61c17f-cec5-4158-9160-8e71c22df9aa">
 
-*    1. Illegal, derived data, and inappropriate sources: CCRP crowdsourcing contributors and moderators must agree to the CCRP Code of Conduct, on sign up, which states that upload of data from restricted or illegal sources is not permitted. On the CCRP Menu the Licences for all bulk 
-*    2. Checks for Crowdsourced data sources: Uploads should not be possible without a source type and source being given by the contributor
-*    3. Checks for moderated bulk upload sources: Source type and source uploads sources must be required fields. Academic moderators must check source links
+*    1. Checklist for features in core code that should be in place to prevent the following:
 
+  **      a) Upload of personal data (other than emails for password reset)**
+           * Is the user email the only personal data collected and is it only used for password reset?
+           * Are protections for emails still sufficient?
+           * Are emails verified? **needs to be implemented asap **
+
+  **      b) Upload of restricted data**
+           * Are crowdsourcing protocols in place which state data sources must be checked for open access permissions, and restricted or 
+             malicious data not permitted - these are agreed to on edit sign up?
+           * Does crowdsourcing only permit manual copy and paste building by building?
+           * Are all bulk uploads moderated by academia via the CCRP's decentralised national model
+           * How are passwords for academic moderation secured
+
+  **      c) Upload of derived data that constitutes restricted data**
+
+  **      d) Upload of spatially located inappropriate/malicious text about occupants in free text boxes?**
+            * Have all text boxes been blocked. Are only yes/no options or dropdowns available?
+            * How should 'Building name' be dealt with?. At present wikipedia link sought for well known buildings 
+
+  **      e) Upload of inappropriate/malicious source links?
+           * Has the CCRP https prefix been checked to be required on all subcats?
+           * Can we do more to check weblinks?
+
+  **      f) Upload of poor quality data?
+           * Has the requirement of 'Source type' and 'Sources' been added to any subcategory to prevent unreferenced data
+           * Is the edit history easily accessible?
+           * Is the last edit visible?
+           * Is the verification button active?
+           * Should the last edit be able to overridden if multiple verifications exist? We need method of brining most reliable data to the
+             top 
+
+       d) Limitation of data?
 
     Limitations in data sources: Data accessibility will vary in each country, the use of computational approaches combined with crowdsouring and live streaming is designed to enable countries to help create draft datasets ;
 
