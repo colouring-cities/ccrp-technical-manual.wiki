@@ -7,7 +7,7 @@ These should be read and agreed to by all members of technical teams:
 
 ## Specific technical protocols
 
-Could CCRP technical group members please comment on the potential adoption of Matrix protocols below- many thanks: 
+Could CCRP technical group members comment on the potential adoption of Matrix protocols below?- many thanks: 
 
 Matrix is an open protocol for decentralised, secure communications.
 
@@ -39,7 +39,7 @@ _Making the specification rely on non-standard/unspecified behaviour of other sy
 For further information see [The Matrix.org Foundation](https://matrix.org/foundation/about/)
 
 
-## Specific dataset and new security and privacy check list for discussion using the ODI's data ethics canvas questions:
+## Specific dataset and new security and privacy check list for discussion using the ODI's data ethics canvas questions
 
 <img width="1196" alt="Screenshot 2023-06-07 at 16 01 45" src="https://github.com/colouring-cities/manual/assets/42236514/2e61c17f-cec5-4158-9160-8e71c22df9aa">
 
