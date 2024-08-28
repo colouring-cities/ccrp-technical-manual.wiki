@@ -9,6 +9,7 @@ This wiki is intended as a centralised repository of all the information that en
 * [Importing Building Footprints](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Importing-Building-Footprints)
 
 ## Working with the Platform
+* [Adding new building attribute fields](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Adding-new-building-attribute-fields)
 
 
 ## More
