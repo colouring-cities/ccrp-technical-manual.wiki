@@ -13,6 +13,9 @@ This wiki is intended as a centralised repository of all the information that en
 * [Adding new building attribute fields](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Adding-new-building-attribute-fields)
 * [Troubleshooting](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Troubleshooting)
 
+## Deploying a Colouring Cities Platform
+* []()
+
 
 ## More
 * [How does the Colouring Cities system work?](https://github.com/colouring-cities/ccrp-technical-manual/wiki/How-does-the-system-work)
