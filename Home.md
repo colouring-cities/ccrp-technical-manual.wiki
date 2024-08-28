@@ -1,4 +1,11 @@
+Welcome to the Colouring Cities Technical Manual.  
 
+This wiki is intended as a centralised repository of all the information that engineers and RSEs will need to know about the Colouring Cities research programme, the core code and how to get started with your own Colouring [City/Country] platform.
+
+## Setup
+* [How to set up a Colouring platform development environment](https://github.com/colouring-cities/ccrp-technical-manual/wiki/) 
+
+## More
 * [How does the Colouring Cities system work?](https://github.com/colouring-cities/ccrp-technical-manual/wiki/How-does-the-system-work)
 * [Who's involved?](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Who's-involved%3F)
 * [CCRP RSE protocols](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Technical-protocols)
@@ -6,7 +13,6 @@
 * [RSE job spec & tips for creating sustainable teams](https://github.com/colouring-cities/ccrp-technical-manual/wiki/RSE-job-spec-&-tips-for-creating-sustainable-teams)
 * [GitHub access levels](https://github.com/colouring-cities/ccrp-technical-manual/wiki/GitHub-access-levels)
 * [Building Footprint sources](https://github.com/colouring-cities/manual/wiki/G2.-BUILDING-FOOTPRINTS-SOURCES)
-* [How to set up a Colouring platform development environment](https://github.com/colouring-cities/ccrp-technical-manual/wiki/) 
 * [CCRP Domain name use](https://github.com/colouring-cities/ccrp-technical-manual/wiki/CCRP-Domain-name-use)
 * [Security & Backups](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Security-&-Backups)
 * [Server and storage requirements](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Server-and-storage-requirements)
