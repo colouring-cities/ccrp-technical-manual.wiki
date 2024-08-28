@@ -5,6 +5,7 @@ This wiki is intended as a centralised repository of all the information that en
 ## Setting up the Platform
 * [How to set up a Colouring platform development environment](https://github.com/colouring-cities/ccrp-technical-manual/wiki/How-to-set-up-a-Colouring-platform-development-environment) 
 * [Working with the Colouring Cities Core Platform](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Working-with-the-Colouring-Cities-Core-Platform)
+* [Setting up a Hyper-V Virtual Machine](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Setting-up-a-Hyper%E2%80%90V-Virtual-Machine)
 * [Setting up a local development environment](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Setting-up-a-local-development-environment)
 * [Configuring the Colouring Cities Platform](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Configuring-the-Colouring-Cities-Core-Platform)
 * [Importing Building Footprints](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Importing-Building-Footprints)
