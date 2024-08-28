@@ -2,11 +2,14 @@ Welcome to the Colouring Cities Technical Manual.
 
 This wiki is intended as a centralised repository of all the information that engineers and RSEs will need to know about the Colouring Cities research programme, the core code and how to get started with your own Colouring [City/Country] platform.
 
-## Setup
+## Setting up the Platform
 * [How to set up a Colouring platform development environment](https://github.com/colouring-cities/ccrp-technical-manual/wiki/How-to-set-up-a-Colouring-platform-development-environment) 
 * [Setting up a local development environment](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Setting-up-a-local-development-environment)
 * [Configuring the Colouring Cities Platform](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Configuring-the-Colouring-Cities-Core-Platform)
 * [Importing Building Footprints](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Importing-Building-Footprints)
+
+## Working with the Platform
+
 
 ## More
 * [How does the Colouring Cities system work?](https://github.com/colouring-cities/ccrp-technical-manual/wiki/How-does-the-system-work)
