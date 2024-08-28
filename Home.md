@@ -14,8 +14,7 @@ This wiki is intended as a centralised repository of all the information that en
 * [Troubleshooting](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Troubleshooting)
 
 ## Deploying a Colouring Cities Platform
-* []()
-
+* [Setting up a production environment](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Setting-Up-A-Production-Environment)
 
 ## More
 * [How does the Colouring Cities system work?](https://github.com/colouring-cities/ccrp-technical-manual/wiki/How-does-the-system-work)
