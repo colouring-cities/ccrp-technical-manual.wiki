@@ -1,9 +1,14 @@
-## Introduction
-The CCRP as a Decentralised Moderated Network for Open Data on Building Stocks. The CCRP GitHub repository contains a set of tools designed ad managed in such  a way as to to create a sustainable, resilient and ethical system. 
 
 
 ## **Code that supports a dentralised international knowledge and data sharing model**
-The CCRP is an informal international network of academic institutions that oversee Colouring Cities open data visualisation platforms/open databases which provide open spatial data on national building stocks. The research programme is only open to academic researchers, though all code and data and methods are released under open licences. There are are no formal agreements but institutions must provide proof of academic status, and agree to follow CCRP protocols, in addition to working to their own academic protocols. A critical feature of CCRP system design is not just research-led but that it is developed and led from the bottom up by academic researchers with common values and relevant expertise.  
+The CCRP as a Decentralised Network for Open Data Platforms on Building Stocks moderated by academia. The CCRP GitHub repository contains a set of tools that are designed and managed in such a way as to ensure that the network is as sustainable, resilient and effecticve as possible. 
+
+The CCRP's international network comprises of academic institutions that oversee Colouring Cities open data visualisation platforms/open databases which provide open spatial data on national building stocks. The research programme is only open to academic researchers as this is a research led project where trust is paramount. The is particularly important as all code and data and methods are released under open licences and are accessible to all. There are are no formal agreements between CCRP Partners however all partner institutions must provide proof of academic status, and agree to CCRP protocols in addition to already meeting their own academic protocols to enable trusted network development. Academic emails are also required.
+
+<img width="572" alt="Screenshot 2024-09-02 at 08 31 59" src="https://github.com/user-attachments/assets/589a26cd-f0f6-4aa4-a7ea-d682ce6467fd">
+
+
+A critical feature of CCRP system design is not just research-led but that it is developed and led from the bottom up by academic researchers with common values and relevant expertise.  
 
 ## **Protocols and values that underpin the dentralised international knowledge and data sharing model**
 We are increasingly looking at supplementing CCRP protocols with Matrix protocols [Matrix.org](https://www.matrix.org/foundation/about/) below. Matrix is an open protocol for decentralised, secure communications with Professor John Crowcroft at University of Cambridge. The current plan is to use Matrix values as a third stage filter (in addition to academic affiliation and research expertise) for new academic researchers interested in becoming involved, and to assess the extent to which CCRP protocols could be improved.
