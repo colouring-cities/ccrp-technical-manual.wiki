@@ -1,4 +1,5 @@
 
+being edited by PH  sep 2024
 
 ## **Code that supports a dentralised international knowledge and data sharing model**
 The CCRP as a Decentralised Network for Open Data Platforms on Building Stocks moderated by academia. The CCRP GitHub repository contains a set of tools that are designed and managed in such a way as to ensure that the network is as sustainable, resilient and effecticve as possible. 
