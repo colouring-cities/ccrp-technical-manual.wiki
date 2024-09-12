@@ -7,7 +7,7 @@ The CCRP offers two options to help you get set up and started with the Colourin
 * We can do the basic setup, and then provide you with documentation and support for getting started yourself.
 * Alternatively, we can help get you started (if you provide us with access to the server/virtual machine where the platform will be hosted).
 
-More information can be found on our Onboarding page.
+More information can be found on our [Onboarding page](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Onboarding).
 
 ## Setting up the Platform
 * [How to set up a Colouring platform development environment](https://github.com/colouring-cities/ccrp-technical-manual/wiki/How-to-set-up-a-Colouring-platform-development-environment) 
