@@ -5,7 +5,7 @@ This wiki is intended as a centralised repository of all the information that en
 ## CCRP Onboarding 
 The CCRP offers two options to help you get set up and started with the Colouring Cities platform. 
 * We can do the basic setup, and then provide you with documentation and support for getting started yourself.
-* Alternatively, we can help get you started (if you provide us with access to the server/virtual machine where the platform will be hosted).
+* Alternatively, we can help get the platform fully up-and-running and ready to use (if you provide us with access to the server/virtual machine where the platform will be hosted).
 
 More information can be found on our [Onboarding page](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Onboarding).
 
