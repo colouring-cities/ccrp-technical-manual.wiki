@@ -10,15 +10,23 @@ We also create [a Team](https://github.com/orgs/colouring-cities/teams/ccrp-coun
 - Access to the [Technical Manual](https://github.com/colouring-cities/ccrp-technical-manual/wiki) (you are here!)
 - Access to other Colouring Cities sites/tools, such as the [Impact Studies site](https://github.com/colouring-cities/impact-studies), so you can contribute to other parts of the programme too.
 
-## B1. Getting Started Yourself
+### Timing
+This process takes approximately 10 minutes, assuming we have a GitHub username(s) of at least one person who will be responsible for managing the team..
+
+## B. Configuring the Platform
+
+### B1. Getting Started Yourself
 
 We provide [full instructions and documentation](https://github.com/colouring-cities/ccrp-technical-manual/wiki#setting-up-the-platform) on how to set up your Colouring Citities platform, set up the database, import building footprints and start uploading data into the platform. This is an ideal way for engineers to begin to familiarise themselves with the tool. If you encounter any problems, then we can offer support (and hope you will collaborate with us to update the documentation for our tools and processes).
 
-## B2. Additional Setup
+### B2. Additional Setup
 
 Alternatively, we can do some of the additional setup for you. This includes initialising the database and footprints. This will leave you with a platform that is ready for use.
 
 _Note: To do that, you must grant us access to the server/virtual machine where the platform is hosted, as well as the building footprints._
+
+### Timing
+Part B should only take a couple of hours.
 
 ## C. Training and Support
 
