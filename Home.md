@@ -22,6 +22,7 @@ More information can be found on our [Onboarding page](https://github.com/colour
 * [Troubleshooting](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Troubleshooting)
 
 ## Deploying a Colouring Cities Platform
+* [How are other Colouring Cities platforms set up?](https://github.com/colouring-cities/ccrp-technical-manual/wiki/How-are-the-Colouring-Cities-platforms-set-up%3F)
 * [Setting up a production environment](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Setting-Up-A-Production-Environment)
 
 ## More
