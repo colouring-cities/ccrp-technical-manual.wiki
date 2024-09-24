@@ -18,6 +18,9 @@ This process takes approximately 10 minutes, assuming we have a GitHub username(
 
 If you send us the footprints for all of the buildings in the city/region/country that you are interested in colouring, then we can set up a working test version of the Colouring Cities platform. This would be on a local Virtual Machine (VM) and not accessible online, but we could do a live demo over Zoom. Alternatively, we could create screenshots or a short video of the site being used for you to share with colleagues, funders and other shareholders.
 
+### Timing
+This can be done in a day, if we have the building footprints (and, ideally, some sample data - but we can set up a demo with placeholder data).
+
 ## C. Configuring the Platform
 
 ### C1. Getting Started Yourself
