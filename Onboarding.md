@@ -10,6 +10,12 @@ We also create [a Team](https://github.com/orgs/colouring-cities/teams/ccrp-coun
 - Access to the [Technical Manual](https://github.com/colouring-cities/ccrp-technical-manual/wiki) (you are here!)
 - Access to other Colouring Cities sites/tools, such as the [Impact Studies site](https://github.com/colouring-cities/impact-studies), so you can contribute to other parts of the programme too.
 
+### Process
+For those administrating the CCRP Organisation, this involves the following steps:
+
+- Create a team for the new country as a sub-team of the [CCRP Country Teams](https://github.com/orgs/colouring-cities/teams/ccrp-country-teams) team. This will grant all members of that new team access to the relevant Core repositories.
+- Create a fork of the Core repository - making sure to keep it within the Colouring Cities organisation - and rename it to colouring-[country]. Make sure to give the new team 'Maintain' access to that repository.
+
 ### Timing
 
 This process takes approximately 10 minutes, assuming we have a GitHub username(s) of at least one person who will be responsible for managing the team.
