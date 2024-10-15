@@ -31,6 +31,7 @@ When you are ready to deploy your production environment, follow these steps:
 ## More
 Additional information (and pages that are, as yet, uncategorised)
 * [How does the Colouring Cities system work?](https://github.com/colouring-cities/ccrp-technical-manual/wiki/How-does-the-system-work)
+* [Researcher onboarding](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Academic-researcher-site-%E2%80%90-sign-in,-automatic-verifyication,-filtering,-notifications,-expert-signposting)
 * [Who's involved?](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Who's-involved%3F)
 * [CCRP RSE protocols](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Technical-protocols)
 * [RSE Group Monthly meetings](https://github.com/colouring-cities/ccrp-technical-manual/wiki/RSE-Group-Monthly-meetings)
