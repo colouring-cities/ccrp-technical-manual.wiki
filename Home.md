@@ -27,6 +27,7 @@ Below are some guides on how to add new content to the Colouring Cities platform
 When you are ready to deploy your production environment, follow these steps:
 * [How are other Colouring Cities platforms set up?](https://github.com/colouring-cities/ccrp-technical-manual/wiki/How-are-the-Colouring-Cities-platforms-set-up%3F)
 * [Setting up a production environment](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Setting-Up-A-Production-Environment)
+* [Recommended Protocols and Best Practices](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Recommended-Protocols-and-Best-Practices)
 
 ## More
 Additional information (and pages that are, as yet, uncategorised)
