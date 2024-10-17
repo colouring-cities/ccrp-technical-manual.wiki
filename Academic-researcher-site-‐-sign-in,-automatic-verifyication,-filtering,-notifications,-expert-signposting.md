@@ -1,1 +1,4 @@
-Chris we can work on here
+Schema currently being worked on by Concordia and Turing
+
+
+
