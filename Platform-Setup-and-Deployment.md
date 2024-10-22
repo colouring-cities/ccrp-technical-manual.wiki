@@ -17,4 +17,9 @@ When you are ready to deploy your production environment, follow these steps:
 * [Recommended Protocols and Best Practices](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Recommended-Protocols-and-Best-Practices)
 
 ## Security and Backups
-[Security and Backups](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Security-&-Backups)
+* [Security and Backups](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Security-&-Backups)
+
+## Adding and downloading data
+* [Creating user accounts](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Sign-up-&-email-verification)
+* [Adding new attribute fields](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Adding-new-building-attribute-fields)
+* [Downloads](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Downloads-&-Global-database-search-facility)
