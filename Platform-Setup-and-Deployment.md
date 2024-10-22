@@ -1,3 +1,7 @@
+## Setup Requirements
+* [Server and Storage Requirements](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Server-and-storage-requirements)
+* [Here](https://github.com/colouring-cities/manual/wiki/G2.-BUILDING-FOOTPRINTS-SOURCES) is a page where you can find information on building footprint sources other platforms are using, and add information on your sources.
+
 ## Setting up a development environment
 * [How to set up a Colouring platform development environment](https://github.com/colouring-cities/ccrp-technical-manual/wiki/How-to-set-up-a-Colouring-platform-development-environment) 
 * [Working with the Colouring Cities Core Platform](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Working-with-the-Colouring-Cities-Core-Platform)
@@ -11,3 +15,6 @@ When you are ready to deploy your production environment, follow these steps:
 * [How are other Colouring Cities platforms set up?](https://github.com/colouring-cities/ccrp-technical-manual/wiki/How-are-the-Colouring-Cities-platforms-set-up%3F)
 * [Setting up a production environment](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Setting-Up-A-Production-Environment)
 * [Recommended Protocols and Best Practices](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Recommended-Protocols-and-Best-Practices)
+
+## Security and Backups
+[Security and Backups](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Security-&-Backups)
