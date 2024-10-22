@@ -20,14 +20,14 @@ Information on current and past CCRP research software engineers and RSE job spe
 * [RSE Group Monthly meetings](https://github.com/colouring-cities/ccrp-technical-manual/wiki/RSE-Group-Monthly-meetings)
 
 ## CCRP GitHub Onboarding
-When a new Colouring Cities Platform partner joins the project, Turing sets up everything for them on GitHub, including creating a fork of the Core platform and adding users to a Team, so they have access to everything they need to get started.
-
-More details on the onboarding process can be found [here](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Onboarding).
+We have [an onboarding process](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Onboarding) for new Colouring Cities Platform partners joining the project. The Turing team will set up everything on GitHub, including creating a fork of the Core platform and adding users to a Team, so they have access to everything they need to get started.
 
 ## Platform Setup and Deployment
-The CCRP currently offers two options to help you get started with the Colouring Cities platform. The link below includes information on Domain Names and building footprints.
-* Partners can set up the platforms themselves. Step-by-step instructions for doing this can be found [here](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Platform-Setup-and-Deployment). We recommend doing this, if possible, as a way to introduce engineers to the platform and how it works.
+The CCRP currently offers two options to help you get started with the Colouring Cities platform. 
+* Partners can set up the platforms themselves.  We recommend doing this, if possible, as a way to introduce engineers to the platform and how it works.
 * Alternatively, we can help get the platform ready to use, if you provide us with access to open building footprints and the server/virtual machine where the platform will be hosted.
+
+We have created [step-by-step instructions](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Platform-Setup-and-Deployment) for setting up the platform, including information on Domain Names and building footprints.
 
 ## Troubleshooting
 Guides to support Colouring Cities platform development and how to fix some common issues.
