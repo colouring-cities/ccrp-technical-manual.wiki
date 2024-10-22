@@ -1,5 +1,7 @@
 The CCRP offers two options to help you get set up and started with the Colouring Cities platform.
 
+* [CCRP Domain name use](https://github.com/colouring-cities/ccrp-technical-manual/wiki/CCRP-Domain-name-use)
+
 ## A. Basic Setup
 
 This involves creating a clone of [the Colouring Core repository](https://github.com/colouring-cities/colouring-core) for you and your team.  
@@ -15,6 +17,8 @@ For those administrating the CCRP Organisation, this involves the following step
 
 - Create a team for the new country as a sub-team of the [CCRP Country Teams](https://github.com/orgs/colouring-cities/teams/ccrp-country-teams) team. This will grant all members of that new team access to the relevant Core repositories.
 - Create a fork of the Core repository - making sure to keep it within the Colouring Cities organisation - and rename it to colouring-[country]. Make sure to give the new team 'Maintain' access to that repository.
+
+* [GitHub access levels](https://github.com/colouring-cities/ccrp-technical-manual/wiki/GitHub-access-levels)
 
 ### Timing
 
