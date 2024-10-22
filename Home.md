@@ -1,6 +1,6 @@
 Welcome to the Colouring Cities Technical Manual.  
 
-This wiki is intended as a centralised repository of all the information that engineers and RSEs will need to know about the Colouring Cities Research Programme (CCRP), the core code and how to get started with your own Colouring Cities platform.
+This wiki is intended as a centralised repository of all the technical information that research software engineers will need to know about Colouring Cities (CCRP) and its core code, and how to get started with your own Colouring Cities platform. The Manual is being collaboratively developed across countries by research software engineers involved in the research programme
 
 ## How the CCRP Network works
 An introduction to the CCRP Platform network.
