@@ -53,4 +53,6 @@ The pricing calculator is useful for estimates: https://azure.microsoft.com/en-g
 
 A similar setup to the one described above on Azure would budget at around GBP 150-200 per month. The virtual machines are the largest component of that cost – the smaller B2S instances should be sufficient to start with, and 40-60% discounts are available if you can commit to a contract for a year or three years.
 
+_Please note: we need further discussion on estimated monthly costs for partners. The UK has only just begun to roll out nationally._
+
 Other cloud providers have very similar services for similar prices.
