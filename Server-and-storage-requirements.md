@@ -5,7 +5,7 @@ EDITORS: Group
 
 Virtual Machines
 
-For Colouring London, we use Microsoft Azure and find that the “burstable” instances are cost-efficient because the site sees uneven usage and goes through relatively quiet periods.
+For Colouring Britain, we use Microsoft Azure and find that the “burstable” instances are cost-efficient because the site sees uneven usage and goes through relatively quiet periods.
 
 B series: https://docs.microsoft.com/en-us/azure/virtual-machines/sizes-b-series-burstable
 
