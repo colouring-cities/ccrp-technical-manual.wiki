@@ -35,7 +35,7 @@ We provide [full instructions and documentation](https://github.com/colouring-ci
 
 ### C2. Additional Setup
 
-Alternatively, we can do some of the additional setup for you. This includes initialising the database and footprints. This will leave you with a platform that is ready for use.
+Alternatively, we currently can do some of the additional setup for you. This includes initialising the database and footprints. This will leave you with a platform that is ready for use.
 
 _Note: To do that, you must grant us access to the server/virtual machine where the platform is hosted, as well as the building footprints._
 
