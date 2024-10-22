@@ -12,6 +12,13 @@ This wiki is intended as a centralised repository of all the information that en
 * [Recommended Protocols and Best Practices](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Recommended-Protocols-and-Best-Practices)
 * [Open Licences](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Open-Licences)
 
+## CCRP International RSE Group
+Information on current and past CCRP research software engineers and RSE job specs.
+* [Who's involved?](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Who's-involved%3F)
+* [Technical History 2017‐](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Technical-History-2017%E2%80%90)
+* [RSE job spec & tips for creating sustainable teams](https://github.com/colouring-cities/ccrp-technical-manual/wiki/RSE-job-spec-&-tips-for-creating-sustainable-teams)
+* [RSE Group Monthly meetings](https://github.com/colouring-cities/ccrp-technical-manual/wiki/RSE-Group-Monthly-meetings)
+
 ## [CCRP GitHub Onboarding](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Onboarding)
 When a new Colouring Cities Platform partner joins the project, Turing sets up everything for them on GitHub, including adding users to a Team, so that they have access to the Core platform and their own repository.
 
@@ -19,23 +26,19 @@ When a new Colouring Cities Platform partner joins the project, Turing sets up e
 The CCRP offers two options to help you get set up and started with the Colouring Cities platform.
 * Partners can set up the platforms themselves, instructions for doing this can be found here:
 * Alternatively, we can help get the platform fully up-and-running and ready to use (if you provide us with access to open building footprints and the server/virtual machine where the platform will be hosted).
-* This section includes information on Domain Names, building footprints &
+* This section also includes information on Domain Names and building footprints.
 
-## Downloads and Search Facilities
-* [Downloads & Global database search facility](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Downloads-&-Global-database-search-facility)
-
-## Additional Resources + Links
-Below are some guides to support Colouring Cities platform development and how to fix some common issues that you may encounter.
-* [RSE Group Monthly meetings](https://github.com/colouring-cities/ccrp-technical-manual/wiki/RSE-Group-Monthly-meetings)
+## Troubleshooting
+Guides to support Colouring Cities platform development and how to fix some common issues.
 * [Troubleshooting common issues](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Troubleshooting)
-* [RSE job spec & tips for creating sustainable teams](https://github.com/colouring-cities/ccrp-technical-manual/wiki/RSE-job-spec-&-tips-for-creating-sustainable-teams)
 
-## [Future features discussion]()
+## [New features in development]()
+Information on new technical features being worked on within or across countries.
 * [Feedback loops between data capture methods](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Feedback-loops-between-data-capture-methods)
 * [Automatic verification of academic emails]()
 * [Data Model second-stage development](https://github.com/colouring-cities/ccrp-technical-manual/wiki/data-model-discussions)
 * [Translation Tools](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Translation-Tools)
-
-## CCRP International RSE Group
-* [Who's involved?](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Who's-involved%3F)
-* [Technical History 2017‐](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Technical-History-2017%E2%80%90)
+* [Mobile functionality/interface]()
+* [Bulk upload tool]()
+* [Showcase Section]()
+* [Global database search facility]()
