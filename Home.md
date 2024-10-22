@@ -2,35 +2,18 @@ Welcome to the Colouring Cities Technical Manual.
 
 This wiki is intended as a centralised repository of all the information that engineers and RSEs will need to know about the Colouring Cities Research Programme (CCRP), the core code and how to get started with your own Colouring [City/Country] platform.
 
-## CCRP Onboarding 
-The CCRP offers two options to help you get set up and started with the Colouring Cities platform. 
-* We can do the basic setup, and then provide you with documentation and support for getting started yourself.
-* Alternatively, we can help get the platform fully up-and-running and ready to use (if you provide us with access to the server/virtual machine where the platform will be hosted).
+## [CCRP GitHub Onboarding](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Onboarding)
+When a new Colouring Cities Platform partner joins the project, Turing sets up everything for them on GitHub, including adding users to a Team, so that they have access to the Core platform and their own repository.
 
-More information can be found on our [Onboarding page](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Onboarding).
+## [Platform Setup and Deployment](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Platform-Setup-and-Deployment)
+The CCRP offers two options to help you get set up and started with the Colouring Cities platform.
+* Partners can set up the platforms themselves, instructions for doing this can be found here:
+* Alternatively, we can help get the platform fully up-and-running and ready to use (if you provide us with access to open building footprints and the server/virtual machine where the platform will be hosted).
 
-## Setting up the Platform
-The following pages describe how to configure a development environment for Colouring Cities.
-* [How to set up a Colouring platform development environment](https://github.com/colouring-cities/ccrp-technical-manual/wiki/How-to-set-up-a-Colouring-platform-development-environment) 
-* [Working with the Colouring Cities Core Platform](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Working-with-the-Colouring-Cities-Core-Platform)
-* [Setting up a Hyper-V Virtual Machine](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Setting-up-a-Hyper%E2%80%90V-Virtual-Machine)
-* [Setting up a local development environment](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Setting-up-a-local-development-environment)
-* [Configuring the Colouring Cities Platform](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Configuring-the-Colouring-Cities-Core-Platform)
-* [Importing Building Footprints](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Importing-Building-Footprints)
-
-## Working with the Platform
-Below are some guides on how to add new content to the Colouring Cities platform and how to fix some common issues that you may encounter.
+## Additional Resources + Links
+Below are some guides to support Colouring Cities platform development and how to fix some common issues that you may encounter.
 * [Adding new building attribute fields](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Adding-new-building-attribute-fields)
-* [Troubleshooting](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Troubleshooting)
-
-## Deploying a Colouring Cities Platform
-When you are ready to deploy your production environment, follow these steps:
-* [How are other Colouring Cities platforms set up?](https://github.com/colouring-cities/ccrp-technical-manual/wiki/How-are-the-Colouring-Cities-platforms-set-up%3F)
-* [Setting up a production environment](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Setting-Up-A-Production-Environment)
-* [Recommended Protocols and Best Practices](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Recommended-Protocols-and-Best-Practices)
-
-## More
-Additional information (and pages that are, as yet, uncategorised)
+* [Troubleshooting common issues](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Troubleshooting)
 * [How does the Colouring Cities system work?](https://github.com/colouring-cities/ccrp-technical-manual/wiki/How-does-the-system-work)
 * [Researcher onboarding](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Academic-researcher-site-%E2%80%90-sign-in,-automatic-verifyication,-filtering,-notifications,-expert-signposting)
 * [Who's involved?](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Who's-involved%3F)
