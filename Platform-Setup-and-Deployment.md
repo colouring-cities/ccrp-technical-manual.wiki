@@ -1,0 +1,13 @@
+## Setting up a development environment
+* [How to set up a Colouring platform development environment](https://github.com/colouring-cities/ccrp-technical-manual/wiki/How-to-set-up-a-Colouring-platform-development-environment) 
+* [Working with the Colouring Cities Core Platform](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Working-with-the-Colouring-Cities-Core-Platform)
+* [Setting up a Hyper-V Virtual Machine](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Setting-up-a-Hyper%E2%80%90V-Virtual-Machine)
+* [Setting up a local development environment](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Setting-up-a-local-development-environment)
+* [Configuring the Colouring Cities Platform](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Configuring-the-Colouring-Cities-Core-Platform)
+* [Importing Building Footprints](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Importing-Building-Footprints)
+
+## Deploying a Colouring Cities Platform
+When you are ready to deploy your production environment, follow these steps:
+* [How are other Colouring Cities platforms set up?](https://github.com/colouring-cities/ccrp-technical-manual/wiki/How-are-the-Colouring-Cities-platforms-set-up%3F)
+* [Setting up a production environment](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Setting-Up-A-Production-Environment)
+* [Recommended Protocols and Best Practices](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Recommended-Protocols-and-Best-Practices)
