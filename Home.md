@@ -36,10 +36,10 @@ Guides to support Colouring Cities platform development and how to fix some comm
 ## New features in development
 Information on new technical features being worked on within or across countries.
 * [Feedback loops between data capture methods](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Feedback-loops-between-data-capture-methods)
-* [Automatic verification of academic emails]()
+* [Automatic verification of academic emails](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Automatic-Email-Verification)
 * [Data Model second-stage development](https://github.com/colouring-cities/ccrp-technical-manual/wiki/data-model-discussions)
 * [Translation Tools](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Translation-Tools)
-* [Mobile functionality/interface]()
-* [Bulk upload tool]()
-* [Showcase Section]()
-* [Global database search facility]()
+* [Mobile functionality/interface](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Mobile-Functionality)
+* [Bulk upload tool](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Bulk-Upload-Tool)
+* [Showcase Section](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Showcase-Section)
+* [Global database search facility](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Global-Database-Search-Facility)
