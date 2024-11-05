@@ -1,6 +1,6 @@
 Interaction with the CCRP code and documentation requires a GitHub account.
 
-* You can create a GitHub Account by going to [this page](https://github.com/signup).
+* You can create an Account by going to [the GitHub signup page](https://github.com/signup).
 
 ## Why we use GitHub
 
