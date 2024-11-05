@@ -44,3 +44,6 @@ Information on new technical features being worked on within or across countries
 * [Showcase Section](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Showcase-Section)
 * [Global database search facility](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Global-Database-Search-Facility)
 * CCRP International Webpage and Dashboard
+
+## Demo Video Development
+* [Demo video development](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Demo-Videos)
