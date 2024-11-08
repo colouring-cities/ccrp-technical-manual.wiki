@@ -27,7 +27,7 @@ We use GitHub as our main platform for managing the CCRP.
 * [GitHub Accounts](https://github.com/colouring-cities/ccrp-technical-manual/wiki/GitHub-Accounts)
 
 ## CCRP Onboarding
-We have an onboarding process for new Colouring Cities Platform partners joining the project. The Turing team will set up everything on GitHub, including creating a fork of the Core platform and adding users to a Team, so they have access to everything they need to get started.
+We have an onboarding process for new Colouring Cities Platform partners joining the project. The Turing team will set up everything on GitHub, including creating a fork of the Core platform and adding users to a Team, so they have access to everything they need to get started. We can also create demo videos for you, [see below](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Home/_edit#demo-video-development).
 
 * [Onboarding process](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Onboarding)
 
