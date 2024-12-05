@@ -178,8 +178,9 @@ Restart postgres to pick up config changes.
 sudo service postgresql restart
 ```
 
-Create a superuser role for this user (`<username>`) if it does not already exist. The
-password `<pgpassword>` is arbitrary and probably should not be your Ubuntu login password.
+Create a superuser role for this user (`<username>`) if it does not already exist. The password `<pgpassword>` is arbitrary and probably should not be your Ubuntu login password.
+
+_**Please make a note of the username and password, as they will be used at other stages of the setup process.**_
 
 ```bash
 sudo -u postgres psql -c "SELECT 1 FROM pg_user WHERE usename = '<username>';" | grep -q 1 || sudo -u postgres psql -c "CREATE ROLE <username> SUPERUSER LOGIN PASSWORD '<pgpassword>';"
