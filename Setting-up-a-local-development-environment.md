@@ -1,9 +1,9 @@
-### WARNING: Setup document suitable for development environment, not production server
+### WARNING: Setup document suitable for a development environment, not a production server
 
-This document is intended to guide you through setting up a local development environment for the Colouring Cities application. This guide assumes you already have either already have access to an machine with Ubuntu 18.04 installed, or can use VirtualBox to set up an Ubuntu virtual machine as below.
+This document is intended to guide you through setting up a local development environment for the Colouring Cities application. This guide assumes you already have either already have access to a machine with Ubuntu 18.04 installed, or can use an application such as [VirtualBox](https://www.virtualbox.org/) to set up an Ubuntu virtual machine on Windows as below.
 
 #### Note
-This guide assumes you are working with the ['colouring-core'](https://github.com/colouring-cities/colouring-core) repository. If you are creating your own fork, or want to use a custom city name, then you may wish to change `'colouring-core'` to `'colouring-[your city name]'`.
+This guide assumes you are working with the ['colouring-core'](https://github.com/colouring-cities/colouring-core) repository. If you are creating your own fork, or want to use a custom city name, then you may wish to change `'colouring-core'` to `'colouring-[your city name]'` i.e. `'colouring-narnia'`.
 
 <details>
 <summary>
@@ -57,7 +57,7 @@ ssh <linuxusername>@localhost -p 4022
 - [:computer: Running the application](#computer-running-the-application)
   - [:eyes: Viewing the application](#eyes-viewing-the-application)
 
-## :tulip: Installing the tools and components
+## Installing the tools and components
 
 First upgrade the installed packages to the latest versions, to remove any security warnings.
 
@@ -72,7 +72,7 @@ Now install some essential tools.
 sudo apt-get install -y build-essential git wget curl parallel rename
 ```
 
-### :red_circle: Installing PostgreSQL
+### Installing PostgreSQL
 
 Set the postgres repo for apt (these instructions were taken from [postgresql.org](https://www.postgresql.org/download/linux/ubuntu/)).
 
@@ -100,7 +100,7 @@ and additional geo-spatial tools
 sudo apt-get install -y gdal-bin libspatialindex-dev libgeos-dev libproj-dev
 ```
 
-### :rainbow: Installing Colouring Cities Core Platform
+### Installing Colouring Cities Core Platform
 
 Now clone the `colouring-core` codebase. 
 
@@ -110,7 +110,7 @@ cd ~ && git clone https://github.com/colouring-cities/colouring-core.git
 
 **Note:** We assume here that you will clone the repo into the home directory of your Ubuntu installation. Watch out for later commands in this guide that assume the repo is located at `~/colouring-core` and modify the path if appropriate.
 
-### :arrow_down: Installing Node.js
+### Installing Node.js
 
 Now install Node. It is helpful to define some local variables.
 
@@ -146,7 +146,7 @@ echo $PATH
 echo $NODEJS_HOME
 ```
 
-### :large_blue_circle: Configuring PostgreSQL
+### Configuring PostgreSQL
 
 Now we configure postgres. First ensure postgres is running.
 
@@ -192,7 +192,7 @@ If you intend to load the full CL database from a dump file into your dev enviro
 
 </details><p></p>
 
-### :space_invader: Create an empty database
+### Create an empty database
 
 Now create an empty database configured with geo-spatial tools. The database name (`<colouringcitiesdb>`) is arbitrary.
 
@@ -217,7 +217,7 @@ psql -c "create extension pgcrypto;"
 psql -c "create extension pg_trgm;"
 ```
 
-### :arrow_forward: Configuring Node.js
+### Configuring Node.js
 
 Now upgrade the npm package manager to the most recent release with global privileges. This needs to be performed as root user, so it is necessary to export the node variables to the root user profile.
 
@@ -235,7 +235,7 @@ cd ~/colouring-core/app
 npm install
 ```
 
-### :snake: Set up Python
+### Set up Python
 
 Install python and related tools.
 
@@ -243,7 +243,7 @@ Install python and related tools.
 sudo apt-get install -y python3 python3-pip python3-dev python3-venv
 ```
 
-## :house: Loading the building data
+## Loading the building data
 
 There are several ways to create the Colouring Cities database in your environment. The simplest way if you are just trying out the application would be to use test data from OSM, but otherwise you should follow one of the instructions below to create the full database either from scratch, or from a previously made db (via a dump file).
 
@@ -365,7 +365,7 @@ Create a building record per outline.
 After buildings are loaded or their geometries changed, it is necessary to flush cache files so outdated geometries are not shown.
 This can be achieved by deleting relevant folder at the server.
 
-## :computer: Running the application
+## Running the application
 
 Now we are ready to run the application.
 
