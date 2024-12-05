@@ -1,9 +1,14 @@
+Below are links to information and setup instructions for creating and managing a Colouring Cities platform.
+
 ## Setup Requirements
 * [Server and Storage Requirements](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Server-and-storage-requirements)
 * [Here](https://github.com/colouring-cities/manual/wiki/G2.-BUILDING-FOOTPRINTS-SOURCES) is a page where you can find information on building footprint sources other platforms are using, and add information on your sources.
 
+## Platform Overview
+* [Platform overview](https://github.com/colouring-cities/ccrp-technical-manual/wiki/How-to-set-up-a-Colouring-platform-development-environment) 
+
 ## Setting up a development environment
-* [How to set up a Colouring platform development environment](https://github.com/colouring-cities/ccrp-technical-manual/wiki/How-to-set-up-a-Colouring-platform-development-environment) 
+The following instructions are intended to be a step-by-step guide to creating a local development environment for developing and testing a Colouring Cities platform. We are in the process of breaking this down into different steps for different types of hosting.
 * [Working with the Colouring Cities Core Platform](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Working-with-the-Colouring-Cities-Core-Platform)
 * [Setting up a Hyper-V Virtual Machine](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Setting-up-a-Hyper%E2%80%90V-Virtual-Machine)
 * [Setting up a local development environment](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Setting-up-a-local-development-environment)
