@@ -1,5 +1,10 @@
 Below are links to information and setup instructions for creating and managing a Colouring Cities platform.
 
+### How long does it take?
+Depending on your operating system/server, level of experience and availability of the data, the process of getting started with the code, initialising the database and importing your building footprints should only take a few hours. You should be able to complete this within a day. 
+
+Note: We are working on optimising the onboarding process. Please contact Polly or one of the governance team for more information about who is working on these features, or if you have any suggestions.
+
 ## Setup Requirements
 * [Server and Storage Requirements](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Server-and-storage-requirements)
 * [Here](https://github.com/colouring-cities/manual/wiki/G2.-BUILDING-FOOTPRINTS-SOURCES) is a page where you can find information on building footprint sources other platforms are using, and add information on your sources.
