@@ -1,6 +1,6 @@
 ### WARNING: Setup document suitable for a development environment, not a production server
 
-This document is intended to guide you through setting up a local development environment for the Colouring Cities application. This guide assumes you already have either already have access to a machine with Ubuntu 18.04 installed, or can use an application such as [VirtualBox](https://www.virtualbox.org/) to set up an Ubuntu virtual machine on Windows as below.
+This document is intended to guide you through setting up a local development environment for the Colouring Cities application. This guide assumes you already have either already have access to a machine with Ubuntu installed, or can use an application such as [VirtualBox](https://www.virtualbox.org/) to set up an Ubuntu virtual machine on Windows as below.
 
 #### Note
 This guide assumes you are working with the ['colouring-core'](https://github.com/colouring-cities/colouring-core) repository. If you are creating your own fork, or want to use a custom city name, then you may wish to change `'colouring-core'` to `'colouring-[your city name]'` i.e. `'colouring-narnia'`.
