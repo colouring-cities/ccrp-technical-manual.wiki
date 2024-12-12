@@ -9,6 +9,11 @@ Below are links to information and setup instructions for creating and managing 
 
 ## Setting up a development environment
 The following instructions are intended to be a step-by-step guide to creating a local development environment for developing and testing a Colouring Cities platform. We are in the process of breaking this down into different steps for different types of hosting.
+
+### Development server options
+Please read [this guide] to getting started with a development server on various platforms and operating systems.
+
+### Setup Instructions
 * [Working with the Colouring Cities Core Platform](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Working-with-the-Colouring-Cities-Core-Platform)
 * [Setting up a Hyper-V Virtual Machine](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Setting-up-a-Hyper%E2%80%90V-Virtual-Machine)
 * [Setting up a local development environment](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Setting-up-a-local-development-environment)
