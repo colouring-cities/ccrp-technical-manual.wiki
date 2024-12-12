@@ -365,7 +365,9 @@ Create a building record per outline.
 
 <details>
 <summary> Importing building footprints </summary><p></p>
+
 Alternatively, if you have building footprint data available, then follow [this guide](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Importing-Building-Footprints) to import that data into the database.
+
 </details>
 
 After buildings are loaded or their geometries changed, it is necessary to flush cache files so outdated geometries are not shown.
