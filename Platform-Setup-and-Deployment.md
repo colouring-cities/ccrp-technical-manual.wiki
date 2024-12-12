@@ -11,7 +11,7 @@ Below are links to information and setup instructions for creating and managing 
 The following instructions are intended to be a step-by-step guide to creating a local development environment for developing and testing a Colouring Cities platform. We are in the process of breaking this down into different steps for different types of hosting.
 
 ### Development server options
-Please read [this guide] to getting started with a development server on various platforms and operating systems.
+Please read [this guide](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Getting-Started-with-a-Development-Server) to getting started with a development server on various platforms and operating systems.
 
 ### Setup Instructions
 * [Working with the Colouring Cities Core Platform](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Working-with-the-Colouring-Cities-Core-Platform)
