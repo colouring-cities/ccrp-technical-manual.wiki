@@ -1,16 +1,22 @@
 Welcome to the Colouring Cities Technical Manual.  
 
-This wiki is intended as a centralised repository of all the technical information that research software engineers will need to know about Colouring Cities (CCRP) and its core code, and how to get started with your own Colouring Cities platform. The Manual is being collaboratively developed across countries by research software engineers involved in the research programme.
+This wiki is intended as a centralised repository of all the technical information that research software engineers need to know about Colouring Cities (CCRP) and its codebase, including how to get started with your own Colouring Cities platform. The Manual is being collaboratively developed across countries by the international research software engineering team.
 
 ## Overview
 
+Below is a brief overview of how Colouring Cities is currently managed.
 
+### The Platform
+Each Colouring Cities platform consists of a local server and a PostgreSQL database, which are typically hosted together on a Virtual Machine, i.e. on Microsoft's Azure platform. Below, you will find [instructions](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Home/_edit#platform-setup-and-deployment) for how to configure the server, set up the database, import building footprints and everything else you need to get started with Colouring Cities.
 
-## GitHub
-We use GitHub as our main platform for managing the CCRP.
+![image](https://github.com/user-attachments/assets/43ee2f95-6a32-4b78-8b66-9566a2cc2a60)
 
-* [GitHub Organisational Structure](https://github.com/colouring-cities/ccrp-technical-manual/wiki/GitHub-Organisational-Structure)
-* [GitHub Accounts](https://github.com/colouring-cities/ccrp-technical-manual/wiki/GitHub-Accounts)
+### Colouring Core
+Colouring Cities is built around the Colouring Cities Core Platform, which is a repository containing the majority of the code used by all Colouring Cities platforms. All platforms are created ('forked') from the Core Platform. This code can then be easily configured to create a Colouring [City Name/Country Name] platform.
+
+![image](https://github.com/user-attachments/assets/f6867fdd-7c76-45e8-abcb-85fbe39c7de0)
+
+We also encourage all of our partners to contribute to the Core Platform, for example if they develop any new features that would be of use to the rest of the CCRP.
 
 ## CCRP Onboarding
 We have an onboarding process for new Colouring Cities Platform partners joining the project. The Turing team will set up everything on GitHub, including creating a fork of the Core platform and adding users to a Team, so they have access to everything they need to get started. We can also create demo screenshots/videos for you, [see below](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Home/_edit#demo-video-development).
@@ -34,6 +40,12 @@ An introduction to the CCRP Platform network.
 * [CCRP RSE protocols](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Technical-protocols)
 * [Recommended Protocols and Best Practices](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Recommended-Protocols-and-Best-Practices)
 * [Open Licences](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Open-Licences)
+
+## GitHub
+We use GitHub as our main platform for managing the CCRP.
+
+* [GitHub Organisational Structure](https://github.com/colouring-cities/ccrp-technical-manual/wiki/GitHub-Organisational-Structure)
+* [GitHub Accounts](https://github.com/colouring-cities/ccrp-technical-manual/wiki/GitHub-Accounts)
 
 ## CCRP International RSE Group
 Information on current and past CCRP research software engineers and RSE job specs.
