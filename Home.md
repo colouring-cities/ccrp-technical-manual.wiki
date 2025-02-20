@@ -3,24 +3,29 @@ Welcome to the Colouring Cities Technical Manual.
 This wiki is intended as a centralised repository of all the technical information that research software engineers need to know about Colouring Cities (CCRP) and its codebase, including how to get started with your own Colouring Cities platform. The Manual is being collaboratively developed across countries by the international research software engineering team.
 
 ## Overview
+Each Colouring Cities platform consists of a Web Application and a PostgreSQL Database, which are typically hosted together on a Virtual Machine, i.e. on Microsoft's Azure platform. 
 
-Below is a brief overview of how Colouring Cities is currently managed.
+![image](https://github.com/user-attachments/assets/2257ae5f-805f-4444-9e6f-50ba774f3c45)
 
-### The Platform
-Each Colouring Cities platform consists of a local server and a PostgreSQL database, which are typically hosted together on a Virtual Machine, i.e. on Microsoft's Azure platform. Below, you will find [instructions](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Home/_edit#platform-setup-and-deployment) for how to configure the server, set up the database, import building footprints and everything else you need to get started with Colouring Cities.
+Every platform is created as a fork from the Colouring Cities Core Platform, allowing everyone to use the same customisable codebase to quickly get their platform up and running. Users can also contribute to the Core Platform, allowing new features to be added and used by everyone in the CCRP.
+
+![image](https://github.com/user-attachments/assets/64767904-7ae5-424d-b1dd-0093d0f6ab92)
+
+Below, you will find [instructions](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Home/_edit#platform-setup-and-deployment) for how to configure the server, set up the database, import building footprints and everything else you need to get started with Colouring Cities.
 
 ## CCRP Onboarding
-We have an onboarding process for new Colouring Cities Platform partners joining the project. The Turing team will set up everything on GitHub, including creating a fork of the Core platform and adding users to a Team, so they have access to everything they need to get started. We can also create demo screenshots/videos for you, [see below](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Home/_edit#demo-video-development).
+We have an onboarding process for new Colouring Cities Platform partners joining the project. The Turing team will set up everything on GitHub, including creating a fork of the Core platform and adding users to a Team, so they have access to everything they need to get started.
 
 * [Onboarding process](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Onboarding)
 
 ## Platform Setup and Deployment
+We recommend that new partners get started by creating a local development environment, which can be used to configure the platform and then be used to develop and test new features. Once the platform is ready for deployment, we recommend setting up a Staging Site, so that multiple users can test the application in a safe testing environment, before finally deploying to a Production Site, which is the live version of the platform that is publically accessible to your users.
+
+![image](https://github.com/user-attachments/assets/7b02300e-dd30-4136-bd67-81d6720b07f3)
+
 The CCRP currently offers two options to help you get started with the Colouring Cities platform. 
 
-* Partners can set up the platforms themselves.  We recommend doing this, if possible, as a way to introduce engineers to the platform and how it works.
-* Alternatively, we can help get the platform ready to use, if you provide us with access to open building footprints and the server/virtual machine where the platform will be hosted.
-
-We have created [step-by-step instructions](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Platform-Setup-and-Deployment) for setting up the platform, including information on Domain Names and building footprints.
+Partners should set up the platforms themselves by following our [step-by-step guide](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Platform-Setup-and-Deployment), which includes information on setting up and configuring development and production environments, as well as access to a colouringcities.org domain name and importing building footprints. This is also a good way to introduce engineers to how the platform works.
 
 ## How the CCRP Network works
 An introduction to the CCRP Platform network.
@@ -71,6 +76,6 @@ Information on new technical features being worked on within or across countries
 * CCRP International Webpage and Dashboard
 
 ## Demo Video Development
-We have tolls, templates and support for creating demo videos of your Colouring Cities platform.
+We have limited support for creating demo videos and screenshots of a Colouring Cities platform before development starts, i.e. to create a proof of concept as part of a grant application.
 
 * [Demo video development](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Demo-Videos)
