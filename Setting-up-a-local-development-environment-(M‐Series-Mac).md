@@ -13,9 +13,7 @@ This guide assumes you are working with the ['colouring-core'](https://github.co
   - [:beer: Install Homebrew](#beer-install-homebrew)
   - [:red_circle: Installing PostgreSQL](#red_circle-installing-postgresql)
   - [:large_blue_circle: Configuring PostgreSQL](#large_blue_circle-configuring-postgresql)
-  - [:space_invader: Create 
-![postgres-app-installer](https://github.com/user-attachments/assets/fbc87faa-f969-4ed5-ac91-1dab71c1847b)
-an empty database](#space_invader-create-an-empty-database)
+  - [:space_invader: Create an empty database](#space_invader-create-an-empty-database)
   - [:arrow_down: Installing Node.js using
  NVM](#arrow_down-installing-nodejs-using-nvm)
   - [:snake: Set up Python](#snake-set-up-python)
