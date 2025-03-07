@@ -16,8 +16,8 @@ This guide assumes you are working with the ['colouring-core'](https://github.co
   - [:space_invader: Create an empty database](#space_invader-create-an-empty-database)
   - [:arrow_down: Installing Node.js using NVM](#arrow_down-installing-nodejs-using-nvm)
   - [:snake: Set up Python](#snake-set-up-python)
-  - [:house: Loading the building data](#house-loading-the-building-data)
   - [:rainbow: Installing Colouring Cities Core Platform](#rainbow-installing-colouring-cities-core-platform)
+  - [:house: Loading the building data](#house-loading-the-building-data)
   - [:computer: Running the application](#computer-running-the-application)
   - [:eyes: Viewing the application](#eyes-viewing-the-application)
 
@@ -54,8 +54,8 @@ terminal.integrated.profile.osx
     }
 ```
 
-The new x86 terminal can be accessed by pressing the arrow next to the + icon above the active terminal
-<img src="x86-zsh-vscode.png" width="400">
+The new x86 terminal can be accessed by pressing the arrow next to the + icon above the active terminal  
+<img width="391" alt="x86-zsh-vscode" src="https://github.com/user-attachments/assets/33fbf626-360d-4c37-84f3-d0da37fcef6d" />  
 
 6. Verify that the terminal is using Rosetta. The value should be i386.
 
@@ -64,6 +64,7 @@ arch
 ```
 
 **Note:** :exclamation: The x86 terminal is _**only**_ required for the <u>installation of Node</u> and for <u>running the Colouring Cities application</u>. Please use a normal arm64 terminal for the rest of the installation.
+
 
 ### :beer: Install Homebrew
 
@@ -103,19 +104,19 @@ brew install gnu-sed
 
 1. Download PostgreSQL with all currently supported versions from [Postgres.app](https://postgresapp.com/downloads.html). Postgres.app comes with postgis by default so it does not need to be installed separately.
 
-<img src="postgres-app-installer.png" width="600">
+![image](https://github.com/user-attachments/assets/9675a733-31d3-4d7e-85a5-37176716ae01)
 
 2. Open PostgreSQL then select the + button in the bottom left to create a new server. Enter PostgreSQL 12 as the name and select version PostgreSQL 12. Click Create Server to create the server.
 
-<img src="create-postgres-server.png" width="600">
+![image](https://github.com/user-attachments/assets/8ffc81df-646a-4b4d-abc2-a1665c056cfa)
 
 3. On the list of servers on the left, select PostgreSQL 12.
 
-<img src="select-postgres-12.png" width="600">
+![image](https://github.com/user-attachments/assets/299e3fc1-b12b-483b-8911-f3cb3a2e9104)
 
 4. Click the "Start" button to start the server.
 
-<img src="postgres-running.png" width="600">
+![image](https://github.com/user-attachments/assets/00b5d8eb-756c-4aba-b0ba-ec7953a1cc17)
 
 5. Add the psql executable path to the top of ~/.zshrc
 
