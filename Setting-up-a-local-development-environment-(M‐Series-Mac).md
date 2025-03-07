@@ -14,10 +14,8 @@ This guide assumes you are working with the ['colouring-core'](https://github.co
   - [:red_circle: Installing PostgreSQL](#red_circle-installing-postgresql)
   - [:large_blue_circle: Configuring PostgreSQL](#large_blue_circle-configuring-postgresql)
   - [:space_invader: Create an empty database](#space_invader-create-an-empty-database)
-  - [:arrow_down: Installing Node.js using
- NVM](#arrow_down-installing-nodejs-using-nvm)
+  - [:arrow_down: Installing Node.js using NVM](#arrow_down-installing-nodejs-using-nvm)
   - [:snake: Set up Python](#snake-set-up-python)
-  - [:rainbow: Installing Colouring Cities Core Platform](#rainbow-installing-colouring-cities-core-platform)
   - [:house: Loading the building data](#house-loading-the-building-data)
   - [:rainbow: Installing Colouring Cities Core Platform](#rainbow-installing-colouring-cities-core-platform)
   - [:computer: Running the application](#computer-running-the-application)
