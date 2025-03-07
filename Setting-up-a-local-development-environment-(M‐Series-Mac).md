@@ -1,5 +1,3 @@
-# Setting up a local development environment
-
 ### WARNING: Setup document suitable for development environment, not production server
 
 This document is intended to guide you through setting up a local development environment for the Colouring Cities application. This guide works for Apple Silicon devices without a virtual machine.
