@@ -6,6 +6,8 @@ This document is intended to guide you through setting up a local development en
 
 This guide assumes you are working with the ['colouring-core'](https://github.com/colouring-cities/colouring-core) repository. If you are creating your own fork, or want to use a custom city name, then you may wish to change `'colouring-core'` to `'colouring-[your city name]'`.
 
+If you encounter any issues with this documentation, please feel free to contact Koa Wells: kekoa.wells@concordia.ca
+
 ## Contents
 
 - [:tulip: Installing the tools and components](#tulip-installing-the-tools-and-components)
