@@ -1,15 +1,17 @@
-Welcome to the Colouring Cities Technical Manual.  
+Welcome to the Colouring Cities Research Programme (CCRP) Technical Manual. 
 
-This wiki is intended as a centralised repository of all the technical information that research software engineers need to know about Colouring Cities (CCRP) and its codebase, including how to get started with your own Colouring Cities platform. The Manual is being collaboratively developed across countries by the international research software engineering team.
+This wiki is intended as a centralised repository of all the technical information and documentation that software engineers need to know about the CCRP and its codebase, including how to get started with your own version of the Colouring Cities platform. 
 
-_This is the manual for the CCRP platforms. There is [a separate wiki](https://github.com/colouring-cities/impact-studies/wiki) for the Impact Studies site._
+The Manual is being collaboratively developed across countries by the international research software engineering team, and the hope is that it will be constantly updated over time.
+
+_This is the manual for the main CCRP platforms. There is [a separate wiki/manual](https://github.com/colouring-cities/impact-studies/wiki) for the Impact Studies site._
 
 ## Overview
-Each Colouring Cities platform consists of a Web Application and a PostgreSQL Database, which are typically hosted together on a Virtual Machine, i.e. on Microsoft's Azure platform. 
+Each Colouring Cities platform consists of a Web Application and PostgreSQL Database, which are typically hosted together on a Virtual Machine, i.e. on Microsoft's Azure platform. 
 
 ![image](https://github.com/user-attachments/assets/2257ae5f-805f-4444-9e6f-50ba774f3c45)
 
-Every platform is created as a fork from the Colouring Cities Core Platform, allowing everyone to use the same customisable codebase to quickly get their platform up and running. Users can also contribute to the Core Platform, allowing new features to be added and used by everyone in the CCRP.
+Every platform is created as a fork from the Colouring Cities Core Platform, allowing everyone to use the same customisable core codebase to quickly get their platform up and running. Forks of the Core Platform can then be customised for use in different cities/countries/regions. Users can also contribute to the development of Core Platform, allowing new features to be pushed to the main fork and used by everyone in the CCRP.
 
 ![image](https://github.com/user-attachments/assets/64767904-7ae5-424d-b1dd-0093d0f6ab92)
 
