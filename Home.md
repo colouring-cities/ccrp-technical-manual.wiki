@@ -46,7 +46,7 @@ An introduction to the CCRP Platform network.
 * [Open Licences](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Open-Licences)
 
 ## GitHub
-We use GitHub as our main platform for managing the CCRP. The [Colouring Cities GitHub Organisation](https://github.com/colouring-cities) is host to the code for The Core Platform, Colouring Britain and the other Colouring Cities platforms. It is also the home of the CCRP manuals, the [Impact Studies site](https://colouringcities.org/impact-studies) and the [ColouringCities.org](https://colouringcities.org/) homepage.
+We use GitHub as our main platform for managing the CCRP. The [Colouring Cities GitHub Organisation](https://github.com/colouring-cities) is host to the code for The Core Platform, Colouring Britain and the other Colouring Cities platforms. It is also the home of the CCRP manuals, the [Impact Studies site](https://colouringcities.org/impact-studies) [[Repo](https://github.com/colouring-cities/impact-studies)] and the [ColouringCities.org](https://colouringcities.org/) homepage [[Repo](https://github.com/colouring-cities/colouring-cities.github.io)].
 
 ![image](https://github.com/user-attachments/assets/28b4f3d0-7bde-489f-a83e-a23b08f4642a)
 
