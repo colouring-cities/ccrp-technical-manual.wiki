@@ -26,7 +26,7 @@ This process takes approximately 10 minutes, assuming we have a GitHub username(
 
 ## B. Preview Images/Video
 
-We may have some limited capacity to create preview images/videsos. If you send us the footprints for all of the buildings in the city/region/country that you are interested in colouring, then we can set up a working prototype version of the Colouring Cities platform. This would be on a local Virtual Machine (VM) and not accessible online, but we could do a live demo over Zoom. Alternatively, we could create screenshots or a short video of the site being used for you to share with colleagues, funders and other shareholders.
+We may have some limited capacity to create preview images/videos. If you send us the footprints for all of the buildings in the city/region/country that you are interested in colouring, then we can set up a working prototype version of the Colouring Cities platform. This would be on a local Virtual Machine (VM) and not accessible online, but we could do a live demo over Zoom. Alternatively, we could create screenshots or a short video of the site being used for you to share with colleagues, funders and other shareholders.
 
 - [Demo Videos](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Demo-Videos).
 
@@ -37,20 +37,14 @@ This can be done in a day, if we have the building footprints (and, ideally, som
 
 ### C1. Getting Started Yourself
 
-We provide [full instructions and documentation](https://github.com/colouring-cities/ccrp-technical-manual/wiki#setting-up-the-platform) on how to set up your Colouring Citities platform, set up the database, import building footprints and start uploading data into the platform. This is an ideal way for engineers to begin to familiarise themselves with the tool. If you encounter any problems, then we can offer support (and hope you will collaborate with us to update the documentation for our tools and processes).
+We provide [full instructions and documentation](https://github.com/colouring-cities/ccrp-technical-manual/wiki#setting-up-the-platform) on how to set up your Colouring Cities platform, set up the database, import building footprints and start uploading data into the platform. This is an ideal way for engineers to begin to familiarise themselves with the tool. If you encounter any problems, then we can offer support (and hope you will collaborate with us to update the documentation for our tools and processes).
 
-### C2. Additional Setup
-
-Alternatively, we currently can do some of the additional setup for you. This includes initialising the database and footprints. This will leave you with a platform that is ready for use.
-
-_Note: To do that, you must grant us access to the server/virtual machine where the platform is hosted, as well as the building footprints._
-
-### C3. Docker Image
+### C2. Docker Image
 
 Our colleagues are currently working on creating a containerised version of the Colouring Cities platform using Docker.
 
 ### Timing
-Part B should only take a couple of hours.
+Part C should take a couple of hours.
 
 ## D. Training and Support
 
