@@ -18,7 +18,7 @@ We have an onboarding process for new Colouring Cities Platform partners joining
 
 The Core team will set up everything on [GitHub](https://github.com/colouring-cities), including creating a fork of [the Core platform](https://github.com/colouring-cities/colouring-core) and adding users to a [Team](https://github.com/orgs/colouring-cities/teams/ccrp-country-teams) for your country/institution, so you have access to everything they need to get started.  
 
-We then have a series of [step-by-step instructions](https://github.com/colouring-cities/ccrp-technical-manual/wiki#setting-up-the-platform) that you can use to initialise and customise the platform.
+We then have a series of [step-by-step instructions](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Setting-up-a-local-development-environment) that you can use to initialise and customise a local development environment and then deploy your local version of the platform.
 
 * This page has more information about the [onboarding process](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Onboarding)
 
