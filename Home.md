@@ -14,9 +14,13 @@ Every platform is created as a fork from the Colouring Cities Core Platform, all
 Below, you will find [instructions](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Home/_edit#platform-setup-and-deployment) for how to configure the server, set up the database, import building footprints and everything else you need to get started with Colouring Cities.
 
 ## CCRP Onboarding
-We have an onboarding process for new Colouring Cities Platform partners joining the project. The Turing team will set up everything on GitHub, including creating a fork of the Core platform and adding users to a Team, so they have access to everything they need to get started.
+We have an onboarding process for new Colouring Cities Platform partners joining the project.  
 
-* [Onboarding process](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Onboarding)
+The Core team will set up everything on [GitHub](https://github.com/colouring-cities), including creating a fork of [the Core platform](https://github.com/colouring-cities/colouring-core) and adding users to a [Team](https://github.com/orgs/colouring-cities/teams/ccrp-country-teams) for your country/institution, so you have access to everything they need to get started.  
+
+We then have a series of [step-by-step instructions](https://github.com/colouring-cities/ccrp-technical-manual/wiki#setting-up-the-platform) that you can use to initialise and customise the platform.
+
+* This page has more information about the [onboarding process](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Onboarding)
 
 ## Platform Setup and Deployment
 We recommend that new partners get started by creating a local development environment, which can be used to configure the platform and then be used to develop and test new features. Once the platform is ready for deployment, we recommend setting up a Staging Site, so that multiple users can test the application in a safe testing environment, before finally deploying to a Production Site, which is the live version of the platform that is publically accessible to your users.
