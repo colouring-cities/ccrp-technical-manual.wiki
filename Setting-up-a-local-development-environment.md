@@ -88,7 +88,7 @@ sudo wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo
 sudo apt-get update
 ```
 
-Next install postgres and postgis to enable support for geographical objects.
+Next install postgres and postgis to enable support for geographical objects. Depending on the version of Ubuntu that you are using, you might need to install higher version of postgres. In that case, make sure to install the additional libraries for that version of postgres.
 
 ```bash
 sudo apt-get install -y postgresql-12 postgresql-contrib-12 libpq-dev postgis postgresql-12-postgis-3
@@ -160,13 +160,13 @@ Ensure the `en_US` locale exists.
 sudo locale-gen en_US.UTF-8
 ```
 
-Configure postgres to listen on network connection.
+Configure postgres to listen on network connection. If you have installed another version of postgres, replace 12 in the following line with the correct version.
 
 ```bash
 sudo sed -i "s/#\?listen_address.*/listen_addresses '*'/" /etc/postgresql/12/main/postgresql.conf
 ```
 
-Allow authenticated connections from any IP (so includes the host).
+Allow authenticated connections from any IP (so includes the host). Replace 12 in the following line with the correct version here as well.
 
 ```bash
 echo "host    all             all             all                     md5" | sudo tee --append /etc/postgresql/12/main/pg_hba.conf > /dev/null
@@ -225,8 +225,9 @@ Now upgrade the npm package manager to the most recent release with global privi
 ```bash
 export NODEJS_HOME=/usr/local/lib/node/node-v16.13.2/bin/
 export PATH=$NODEJS_HOME:$PATH
-sudo env "PATH=$PATH" npm install -g npm@latest
+sudo env "PATH=$PATH" npm install -g npm@8.19.4
 ```
+<!-- As soon as the nodejs version is upgraded the version of npm should be returned to npm@latest on the previous line -->
 
 Now install the required Node packages. This needs to done from the `app` directory of your
 local repository, so that it can read from the `package.json` file.
@@ -301,13 +302,13 @@ Create a virtual environment for python in the `etl` folder of your repository. 
 
 ```bash
 cd ~/colouring-core/etl
-pyvenv colouringcities
+python -m venv venv
 ```
 
 Activate the virtual environment so we can install python packages into it.
 
 ```bash
-source colouringcities/bin/activate
+source venv/bin/activate
 ```
 
 Install python pip package manager and related tools.
