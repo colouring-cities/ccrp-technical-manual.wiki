@@ -34,7 +34,14 @@ Document format
 Blockers for geo-locating data
 
 Linking focus between data and building footprint
-- OS and inspire merge
-- OpenStreetMap & Overture
-- Ebucco 
-- Other open building footprint
+
+Global
+OSM
+Overture
+
+Global region
+EC JCT
+Ebucco
+
+Country specific
+UK (OSL plus INSPIRE)
