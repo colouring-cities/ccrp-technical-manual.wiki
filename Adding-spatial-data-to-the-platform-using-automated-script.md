@@ -43,6 +43,8 @@ See https://github.com/colouring-cities/colouring-core/blob/master/app/src/api/c
 
 # Preparing data
 
+See https://github.com/colouring-cities/ccrp-technical-manual/wiki/Preparing-data-for-import for more detailed info
+
 Prepare data in a CSV file, file should include:
 
 - latitude data
@@ -54,3 +56,4 @@ Prepare data in a CSV file, file should include:
 Use "Generate API key" on user profile page on Colouring platform
 
 # Importing data
+
