@@ -1,3 +1,5 @@
+# API structure
+
 When people are editing attributes manually platform is using API to perform edits.
 
 This can be monitored via network panel in browsers (on Linux can be enabled with F12 key, and switching to Network tab). See https://developer.chrome.com/docs/devtools/network for details about this feature in Chrome, see https://firefox-source-docs.mozilla.org/devtools-user/network_monitor/ for details about this feature in Firefox.
