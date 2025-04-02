@@ -57,3 +57,8 @@ Use "Generate API key" on user profile page on Colouring platform
 
 # Importing data
 
+Following code will need to be edited to work.
+
+One should change `base_url` assignment to point at your platform
+
+`input_file` should be modified to point to Python script
