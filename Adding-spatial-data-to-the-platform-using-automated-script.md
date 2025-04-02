@@ -1,3 +1,6 @@
+This page describes how to import data in automatic fashion.
+This is distinct from regular manual crowdsourcing by editing data at platform.
+
 # API structure
 This section explain structure of payload in API calls and how field names can be easily matched to field names.
 
