@@ -62,6 +62,9 @@ Use "Generate API key" on user profile page on Colouring platform
 
 Following code will need to be edited to work.
 
-One should change `base_url` assignment to point at your platform
+One should change 
 
-`input_file` should be modified to point to Python script
+- `base_url` assignment to point at your platform
+- `input_file` should be modified to point to Python script
+- return value from `data_column()` should be modified to point at column in data file where relevant data is (this is 0-indexed)
+- return value from `data_field_name()` should match name of field (see initial section about structure)
