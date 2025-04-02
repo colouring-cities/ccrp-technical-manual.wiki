@@ -30,4 +30,4 @@ Another edit making edit to Energy Performance & Systems had following payload, 
 }
 ```
 
-When editin
+When editing with Python script very similar queries would be made.
