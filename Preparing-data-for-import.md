@@ -2,4 +2,8 @@ Check data for problems
 
 Check license of data
 
-linking focus between data and building footprint
+Document format
+
+Blockers for geo-locating data
+
+Linking focus between data and building footprint
