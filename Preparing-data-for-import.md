@@ -1,18 +1,5 @@
-Check data for problems
+(Draft method to be updated)
 
-Check license of data
-
-Document format
-
-Blockers for geo-locating data
-
-Linking focus between data and building footprint
-- OS and inspire merge
-- OpenStreetMap & Overture
-- Ebucco 
-- Other open building footprint
-
-Draft for method
 **Step 1. Review the availability of geo-location information in the document.**
 
 - Review the document if it’s associated with a geo-coordination, allowing for mapping capabilities (e.g. Unique Property Reference Number (UPRN), Latitude-Longitude or X-Y).
@@ -34,3 +21,19 @@ Draft for method
 - Upload the point-level dataset, including geo-coordinates, in an appropriate format such as CSV, SHP, or GeoJSON.
 
 * Note: The platform already includes building footprint data, so polygon-level duplicates may not be required.Please check with the Colouring Britain software engineer if you're unsure.
+
+
+(Memo)
+Draft contenCheck data for problems
+
+Check license of data
+
+Document format
+
+Blockers for geo-locating data
+
+Linking focus between data and building footprint
+- OS and inspire merge
+- OpenStreetMap & Overture
+- Ebucco 
+- Other open building footprint
