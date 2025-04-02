@@ -1,0 +1,33 @@
+When people are editing attributes manually platform is using API to perform edits.
+
+This can be monitored via network panel in browsers (on Linux can be enabled with F12 key, and switching to Network tab). See https://developer.chrome.com/docs/devtools/network for details about this feature in Chrome, see https://firefox-source-docs.mozilla.org/devtools-user/network_monitor/ for details about this feature in Firefox.
+
+POST query looks like this: https://cl-staging.uksouth.cloudapp.azure.com/api/buildings/2481763.json
+
+Typical payload (see "Request" tab) looks like this:
+
+```
+{
+  "attributes": {
+    "typology_style_period": "2000-2025 (Early 21st Century)"
+  },
+  "user_attributes": {}
+}
+``` 
+
+this example is result of editing "Which description best suits the building's historical period?" field.
+
+Another edit making edit to Energy Performance & Systems had following payload, for POST https://cl-staging.uksouth.cloudapp.azure.com/api/buildings/2481763.json :
+
+```
+{
+  "attributes": {
+    "sust_breeam_rating": "Very good",
+    "sust_breeam_rating_source_type": "Synthetic data",
+    "sust_breeam_rating_source_link": "https://example.com"
+  },
+  "user_attributes": {}
+}
+```
+
+When editin
