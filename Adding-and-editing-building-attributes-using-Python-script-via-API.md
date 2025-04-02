@@ -1,4 +1,7 @@
 # API structure
+This section explain structure of payload in API calls and how field names can be easily matched to field names.
+
+## Looking at live API calls
 
 When people are editing attributes manually platform is using API to perform edits.
 
@@ -33,3 +36,7 @@ Another edit making edit to Energy Performance & Systems had following payload, 
 ```
 
 When editing with Python script very similar queries would be made.
+
+## Looking at source code
+
+See https://github.com/colouring-cities/colouring-core/blob/master/app/src/api/config/dataFields.ts#L50 (or this source file)
