@@ -12,7 +12,7 @@ Linking focus between data and building footprint
 - Ebucco 
 - Other open building footprint
 
-Draft for method:
+Draft for method
 **Step 1. Review the availability of geo-location information in the document.**
 
 - Review the document if it’s associated with a geo-coordination, allowing for mapping capabilities (e.g. Unique Property Reference Number (UPRN), Latitude-Longitude or X-Y).
