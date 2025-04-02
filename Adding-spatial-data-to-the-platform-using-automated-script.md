@@ -39,4 +39,4 @@ When editing with Python script very similar queries would be made.
 
 ## Looking at source code
 
-See https://github.com/colouring-cities/colouring-core/blob/master/app/src/api/config/dataFields.ts#L50 (or this source file)
+See https://github.com/colouring-cities/colouring-core/blob/master/app/src/api/config/dataFields.ts#L50 (or this source file in platform being used)
