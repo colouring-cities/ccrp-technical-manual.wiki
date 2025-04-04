@@ -11,7 +11,7 @@ Each Colouring Cities platform consists of a Web Application and PostgreSQL Data
 
 ![image](https://github.com/user-attachments/assets/2257ae5f-805f-4444-9e6f-50ba774f3c45)
 
-Every platform is created as a fork from the Colouring Cities Core Platform, allowing everyone to use the same customisable core codebase to quickly get their platform up and running. Forks of the Core Platform can then be customised for use in different cities/countries/regions. Users can also contribute to the development of Core Platform, allowing new features to be pushed to the main fork and used by everyone in the CCRP.
+Every platform is created as a fork from the Colouring Cities Core Platform, allowing everyone to use the same customisable core codebase to quickly get their platform up and running. Forks of the Core Platform can then be customised to a certain extent for use in different cities/countries/regions, however the main purpose of the academic programme is to create branded, standardised networked open spatial databases for countries that, critically,  facilitate cross country analysis. Users can also contribute to the development of Core Platform, allowing new features to be pushed to the main fork and used by everyone in the CCRP.
 
 ![image](https://github.com/user-attachments/assets/64767904-7ae5-424d-b1dd-0093d0f6ab92)
 
