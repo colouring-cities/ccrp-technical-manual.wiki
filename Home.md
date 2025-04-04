@@ -1,10 +1,10 @@
 Welcome to the Colouring Cities Research Programme (CCRP) Technical Manual. 
 
-This wiki is intended as a centralised repository of all the technical information and documentation that software engineers need to know about the CCRP and its codebase, including how to get started with your own version of the Colouring Cities platform. 
+This wiki is intended as a centralised repository of all the technical information and documentation that software engineers need to know about the CCRP and its codebase, including how to get started with your own version of the Colouring Cities platform, how to import data, and what new features being co-developed by CCRP academic partners to improve the system.
 
-The Manual is being collaboratively developed across countries by the international research software engineering team, and the hope is that it will be constantly updated over time.
+The Manual is a live document to which CCRP RSE's have access to, to enable new findings to be recorded and to help platform partners come on board. Monthly Informal International Research Software Engineering meetings, Chaired by Concordia University, are also offered where key technical problems and plans are discussed. 
 
-_This is the manual for the main CCRP platforms. There is [a separate wiki/manual](https://github.com/colouring-cities/impact-studies/wiki) for the Impact Studies site._
+This is the manual for the main CCRP platforms. There is [a separate wiki/manual](https://github.com/colouring-cities/impact-studies/wiki) for the Impact Studies site._
 
 ## Overview
 Each Colouring Cities platform consists of a Web Application and PostgreSQL Database, which are typically hosted together on a Virtual Machine, i.e. on Microsoft's Azure platform. 
