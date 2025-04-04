@@ -1,6 +1,6 @@
 Welcome to the Colouring Cities Research Programme (CCRP) Technical Manual. 
 
-This wiki is intended as a centralised repository of all the technical information and documentation that software engineers need to know about the CCRP and its codebase, including how to get started with your own version of the Colouring Cities platform, how to import data, and what new features being co-developed by CCRP academic partners to improve the system.
+This wiki is intended as a centralised repository of all the technical information and documentation that software engineers need to know about the CCRP and its codebase, including how to get started with your own version of the Colouring Cities platform, how to import data, and what new features are being co-developed by CCRP international academic partners to improve the system.
 
 The Manual is a live document to which CCRP RSE's have access to, to enable new findings to be recorded and to help platform partners come on board. Monthly Informal International Research Software Engineering meetings, Chaired by Concordia University, are also offered where key technical problems and plans are discussed. 
 
