@@ -40,3 +40,8 @@ Next, you will need to connect to your database and then execute the SQL script.
 Make sure you have updated the 'bbox' in `app/src/cc-config.json` to a bounding box that includes the area you want to render. The best way to do this is to use a website like [bboxfinder.com](http://bboxfinder.com). For example, [this link](http://bboxfinder.com/#1.191931,103.566742,1.482302,104.118805) shows the bounding box that was used on the [Colouring Singapore](https://github.com/colouring-cities/colouring-singapore) platform. If the buildings are outside this bounding box, they will not be rendered by the application.
 
 Note: use the "EPSG:3857 - WGS 84 / Pseudo-Mercator" tab at the bottom of the screen to get the coordinates in the correct format.
+
+## Other data formats
+### WKT (for example coming from Overture Data)
+
+WKT can be converted to .geojson
