@@ -1,6 +1,7 @@
 You must have access to building footprints to use the Colouring Cities platform. The user enters data into the system using these footprints to 'colour' the city.
 
 * [Here](https://github.com/colouring-cities/manual/wiki/G2.-BUILDING-FOOTPRINTS-SOURCES) is a page where you can add information on your building footprint sources to help others.
+* [Here is page about automated script upload](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Adding-spatial-data-to-the-platform-using-automated-script)
 
 There are other methods for configuring these footprints, but these are the steps that have been used to initialise other Colouring Cities platforms and the steps that our engineers will follow if we set up your platform for you.
 
