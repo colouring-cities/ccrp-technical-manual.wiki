@@ -60,11 +60,22 @@ Use "Generate API key" on user profile page on Colouring platform
 
 # Importing data
 
-Following code will need to be edited to work.
+Following script can be used https://github.com/colouring-cities/api-script-example
 
-One should change 
+`python upload_tool.py base_url api_key input_file_path data_field_name`
 
-- `base_url` assignment to point at your platform
-- `input_file` should be modified to point to Python script
-- return value from `data_column()` should be modified to point at column in data file where relevant data is (this is 0-indexed)
-- return value from `data_field_name()` should match name of field (see initial section about structure)
+example command could look like
+
+`python upload_tool.py https://cl-staging.uksouth.cloudapp.azure.com 27892782-8278-7827-2782-827827878278 translated.csv landcover`
+
+```
+lon,lat,landcover
+-1.12829566100509,52.6767005878716,Discontinuous urban fabric
+-1.12814816244324,52.6756191338579,Discontinuous urban fabric
+-1.12836652810615,52.6759641143232,Discontinuous urban fabric
+-1.12813763929667,52.6756856329063,Discontinuous urban fabric
+-1.12812620639616,52.6757512771241,Discontinuous urban fabric
+-1.12834350040634,52.6764026246508,Discontinuous urban fabric
+-1.1282312815673,52.6759621853167,Discontinuous urban fabric
+-1.12823105106523,52.6764001303898,Discontinuous urban fabric
+```
