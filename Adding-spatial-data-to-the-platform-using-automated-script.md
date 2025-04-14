@@ -1,6 +1,8 @@
 This page describes how to import data in automatic fashion.
 This is distinct from regular manual crowdsourcing by editing data at platform.
 
+To add building attributes we first need to have building footprints. See [documentation how to add them](https://github.com/colouring-cities/ccrp-technical-manual/wiki/Importing-Building-Footprints).
+
 # API structure
 This section explain structure of payload in API calls and how field names can be easily matched to field names.
 
