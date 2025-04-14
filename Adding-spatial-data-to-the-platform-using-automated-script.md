@@ -68,6 +68,8 @@ example command could look like
 
 `python upload_tool.py https://cl-staging.uksouth.cloudapp.azure.com 27892782-8278-7827-2782-827827878278 translated.csv landcover`
 
+`translated.csv` has content like
+
 ```
 lon,lat,landcover
 -1.12829566100509,52.6767005878716,Discontinuous urban fabric
@@ -79,3 +81,5 @@ lon,lat,landcover
 -1.1282312815673,52.6759621853167,Discontinuous urban fabric
 -1.12823105106523,52.6764001303898,Discontinuous urban fabric
 ```
+
+where `landcover` column has values exactly matching what would be send in API calls
