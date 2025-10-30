@@ -201,6 +201,7 @@ Now edit `sites-available/default` to create a minimal Nginx configuration to te
 	    location / {
                 proxy_pass http://localhost:3000/;
                 proxy_set_header X-Real-IP $remote_addr;
+                proxy_set_header X-Forwarded-Proto https; # This is required for express-session to send Secure cookies correctly
        }
 
 	}
