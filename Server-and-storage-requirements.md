@@ -5,13 +5,9 @@ EDITORS: Group
 
 ### Virtual Machines
 
-For Colouring Britain, we use Microsoft Azure and find that the “burstable” instances are cost-efficient because the site sees uneven usage and goes through relatively quiet periods.
-
-- B series: https://docs.microsoft.com/en-us/azure/virtual-machines/sizes-b-series-burstable
-
 For development, we use local desktops or laptops.
 
-The current setup runs everything in a single virtual machine:
+The current production setup runs everything in a single virtual machine:
 
 * Ubuntu as operating system
 * NodeJS application 
@@ -40,6 +36,10 @@ We also have an additional 256GB disk attached for local storage of backups and 
 Blob storage (Azure blob storage, Amazon S3 Simple Storage Service) is used for long-term storage of database backups and data extracts. This is a pay-what-you-use service with no need to specify storage space or bandwidth upfront, and no practical limits on storage capacity (up to 5PiB).
 
 ## Pricing
+
+For Colouring Britain, we use Microsoft Azure and find that the “burstable” instances are cost-efficient because the site sees uneven usage and goes through relatively quiet periods.
+
+- B series: https://docs.microsoft.com/en-us/azure/virtual-machines/sizes-b-series-burstable
 
 The Azure pricing calculator for estimates: https://azure.microsoft.com/en-gb/pricing/calculator/
 
