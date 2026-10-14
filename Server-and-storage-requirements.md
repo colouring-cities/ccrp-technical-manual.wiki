@@ -13,6 +13,7 @@ For development, we use local desktops or laptops.
 
 The current setup runs everything in a single virtual machine:
 
+* Ubuntu as operating system
 * NodeJS application 
 * PostgreSQL database 
 * Nginx reverse proxy server. 
