@@ -27,9 +27,9 @@ The 'production' site runs on a B8ms virtual machine:
 
 * 8 cores 
 * 32GB RAM 
-* 64GB disk 
+* 64GB disk (larger is recommended)
 
-We also have an additional 256GB disk attached for local storage of backups and data extracts, before moving these to long-term blob storage. 
+We also recommend an additional 512GB disk attached for local storage of backups and data extracts, before moving these to long-term blob storage. 
 
 ## Blob Storage
 
