@@ -25,7 +25,7 @@ The Colouring Britain 'Staging' site runs on a B2s virtual machine:
 
 The 'production' site runs on a B8ms virtual machine:
 
-* 8 cores 
+* 8 cores of Intel(R) Xeon(R) CPU E5-2673 v4 @ 2.30GHz
 * 32GB RAM 
 * 64GB disk (larger is recommended, such as 512GB at least)
 
